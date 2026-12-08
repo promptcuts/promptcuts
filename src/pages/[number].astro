@@ -2,91 +2,83 @@
 import Base from '../layouts/Base.astro';
 import { prompts } from '../lib/prompts.js';
 
-// One page is built for every published prompt, at /0020, /0021, and so on.
+// One page per published prompt, at /0022, /0023, and so on.
 export function getStaticPaths() {
   return prompts.map((p) => ({ params: { number: p.number }, props: { p } }));
 }
 
 const { p } = Astro.props;
 const images = p.images?.length ? p.images : [{ src: '', alt: p.title }];
+const frames = images.length === 1 ? '1 reference frame' : `${images.length} reference frames`;
+const tags = p.tags ?? [];
 ---
 <Base title={`PromptCuts ${p.number} — ${p.title}`} description={p.description}>
-  <div slot="nav-right" class="mono label">
-    <a href="/" class="back">← All prompts</a>
+  <nav class="crumbs mono">
+    <a href="/">Home</a> / <a href="/">← Prompt gallery</a> / <span>{p.title}</span>
+  </nav>
+  <h1 class="page-title">{p.title}</h1>
+
+  <section class="recipe-layout">
+    <div class="stage">
+      <div class="stage-frame">
+        <div class="figure" id="figure">
+          {images[0].src ? <img src={images[0].src} alt={images[0].alt} /> : <div class="ph">Image coming soon</div>}
+        </div>
+        <span class="disclaimer">AI-generated artwork. Not affiliated with any person shown.</span>
+        <span class="refs mono">{frames}</span>
+      </div>
+      {images.length > 1 && (
+        <div class="thumbs" role="group" aria-label="Prompt images">
+          {images.map((img, i) => (
+            <button type="button" class="thumb-btn" data-index={i} aria-current={i === 0 ? 'true' : 'false'} aria-label={`Show image ${i + 1}`}>
+              {img.src ? <img src={img.src} alt="" /> : <span class="ph">{String(i + 1).padStart(2, '0')}</span>}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+
+    <aside class="recipe">
+      <div class="recipe-head"><span class="label">The prompt</span><span class="pill-tag">Free</span></div>
+      <h2>Details</h2>
+      <dl class="kv">
+        <dt>Ratio</dt><dd class="accent">{p.aspect}</dd>
+        <dt>Tool</dt><dd>{p.tool}</dd>
+        <dt>Best for</dt><dd>{p.bestFor}</dd>
+        <dt>Type</dt><dd>{p.type}</dd>
+        <dt>Upload needed</dt><dd>{p.upload}</dd>
+      </dl>
+      <div class="prompt-box"><pre id="prompt">{p.prompt}</pre></div>
+      <button class="btn primary wide" id="copyBtn" type="button">
+        <span id="copyLabel">Copy prompt</span>
+        <svg class="check" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    </aside>
+  </section>
+
+  <div class="row-actions">
+    <div class="tag-row">{tags.map((t) => <span class="tagpill">{t}</span>)}</div>
+    <div class="actions">
+      <a class="btn" href={p.toolUrl} target="_blank" rel="noopener">Open ChatGPT ↗</a>
+      <button class="btn" id="shareBtn" type="button">Share</button>
+    </div>
   </div>
 
-  <main class="hero">
-    <section>
-      <div class="gallery">
-        <div class="frame">
-          <div class="figure" id="figure">
-            {images[0].src
-              ? <img src={images[0].src} alt={images[0].alt} />
-              : <div class="ph">Image coming soon</div>}
-          </div>
-          <span class="corner tl"></span><span class="corner tr"></span>
-          <span class="corner bl"></span><span class="corner br"></span>
-        </div>
-
-        {images.length > 1 && (
-          <div class="thumbs" role="group" aria-label="Prompt images">
-            {images.map((img, i) => (
-              <button type="button" class="thumb-btn" data-index={i} aria-current={i === 0 ? 'true' : 'false'} aria-label={`Show image ${i + 1}`}>
-                {img.src
-                  ? <img src={img.src} alt="" />
-                  : <span class="ph">{String(i + 1).padStart(2, '0')}</span>}
-              </button>
-            ))}
-          </div>
-        )}
-        <div class="counter mono" id="counter">{images.length > 1 ? `01 / ${String(images.length).padStart(2, '0')}` : ''}</div>
-      </div>
-    </section>
-
-    <section>
-      <div class="label"><span class="accent">●</span> Prompt <span class="mono">{p.number}</span></div>
-      <h1>{p.title}</h1>
-      <p class="desc">{p.description}</p>
-
-      <div class="panel">
-        <div class="panel-head"><span class="label">Prompt text</span><span class="label mono">{p.prompt.length} chars</span></div>
-        <div class="panel-body"><pre class="prompt-text" id="prompt">{p.prompt}</pre></div>
-      </div>
-
-      <div class="actions">
-        <button class="btn primary" id="copyBtn" type="button"><span id="copyLabel">Copy prompt</span><svg class="check" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <a class="btn" href={p.toolUrl} target="_blank" rel="noopener">Open ChatGPT ↗</a>
-      </div>
-      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
-
-      <div class="panel">
-        <div class="panel-head"><span class="label">Settings</span></div>
-        <div class="panel-body tight">
-          <dl class="kv">
-            <dt>Ratio</dt><dd class="accent">{p.aspect}</dd>
-            <dt>Tool</dt><dd>{p.tool}</dd>
-            <dt>Identity</dt><dd>Preserved from upload</dd>
-          </dl>
-        </div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-head"><span class="label">How to use</span></div>
-        <div class="panel-body">
-          <ol class="steps">
-            {p.steps.map((s) => <li>{s}</li>)}
-          </ol>
-        </div>
-      </div>
-    </section>
-  </main>
+  <section class="steps-section">
+    <p class="eyebrow">How to use</p>
+    <div class="step-cards">
+      <div class="step-card"><span class="step-num">01</span><h4>Copy the prompt</h4><p>Tap Copy prompt above. It's saved to your clipboard.</p></div>
+      <div class="step-card"><span class="step-num">02</span><h4>Open ChatGPT</h4><p>Open ChatGPT or any AI image generator that accepts a reference photo.</p><a class="btn" style="margin-top:14px" href={p.toolUrl} target="_blank" rel="noopener">Open ChatGPT ↗</a></div>
+      <div class="step-card"><span class="step-num">03</span><h4>Upload your photo</h4><p>Attach a clear photo of yourself, with the face visible and sharp.</p></div>
+      <div class="step-card"><span class="step-num">04</span><h4>Paste and generate</h4><p>Paste the prompt, send it, and wait for your image. If the face looks off, generate again.</p></div>
+    </div>
+  </section>
 </Base>
-
 
 <script define:vars={{ prompt: p.prompt, count: images.length }}>
   const btn = document.getElementById('copyBtn');
   const label = document.getElementById('copyLabel');
-  const btn = document.getElementById('copyBtn');
   const fb = document.getElementById('feedback');
   btn?.addEventListener('click', async () => {
     try {
@@ -100,19 +92,24 @@ const images = p.images?.length ? p.images : [{ src: '', alt: p.title }];
     setTimeout(() => { label.textContent = 'Copy prompt'; btn.classList.remove('done'); }, 2200);
   });
 
-  // Thumbnails: tapping one swaps it into the main frame.
+  document.getElementById('shareBtn')?.addEventListener('click', async () => {
+    try {
+      if (navigator.share) await navigator.share({ title: document.title, url: location.href });
+      else { await navigator.clipboard.writeText(location.href); fb.textContent = 'Link copied.'; }
+    } catch {}
+  });
+
   const figure = document.getElementById('figure');
   const counter = document.getElementById('counter');
-  document.querySelectorAll('.thumb').forEach((t) => {
+  document.querySelectorAll('.thumb-btn').forEach((t) => {
     t.addEventListener('click', () => {
       const i = Number(t.dataset.index);
-      document.querySelectorAll('.thumb').forEach((x, j) => x.setAttribute('aria-current', j === i ? 'true' : 'false'));
+      document.querySelectorAll('.thumb-btn').forEach((x, j) => x.setAttribute('aria-current', j === i ? 'true' : 'false'));
       figure.classList.add('swap');
       setTimeout(() => {
         const src = t.querySelector('img');
         figure.innerHTML = src ? `<img src="${src.src}" alt="" />` : `<div class="ph">${String(i + 1).padStart(2, '0')}</div>`;
         figure.classList.remove('swap');
-        counter.textContent = `${String(i + 1).padStart(2, '0')} / ${String(count).padStart(2, '0')}`;
       }, 300);
     });
   });

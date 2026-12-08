@@ -13,5 +13,13 @@
     "Paste the prompt and generate.",
     "If the face looks off, regenerate rather than editing the prompt."
   ],
-  "prompt": "Prompt text coming soon."
+  "prompt": "Prompt text coming soon.",
+  "tags": [
+    "Placeholder"
+  ],
+  "format": "To be added",
+  "light": "To be added",
+  "setting": "To be added",
+  "mood": "To be added",
+  "about": "Details for this visual set will appear here once the prompt is ready."
 }

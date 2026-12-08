@@ -1,0 +1,47 @@
+# PromptCuts editor settings.
+# Replace YOUR_GITHUB_USERNAME and YOUR_OAUTH_PROXY_URL before using the editor.
+backend:
+  name: github
+  repo: promptcuts/promptcuts
+  branch: main
+  base_url: YOUR_OAUTH_PROXY_URL
+  auth_endpoint: api/auth
+
+media_folder: public/prompts/uploads
+public_folder: /prompts/uploads
+
+collections:
+  - name: prompts
+    label: Prompts
+    label_singular: Prompt
+    folder: src/content/prompts
+    create: true
+    delete: false
+    slug: "{{number}}"
+    extension: json
+    format: json
+    summary: "{{number}} · {{title}}"
+    fields:
+      - { label: "Number (4 digits, never change after publishing)", name: number, widget: string, hint: "Example: 0022" }
+      - { label: Title, name: title, widget: string }
+      - { label: Description, name: description, widget: text, required: false }
+      - { label: "Aspect ratio", name: aspect, widget: string, default: "4:5" }
+      - { label: Tool, name: tool, widget: string, default: "ChatGPT" }
+      - { label: "Tool link", name: toolUrl, widget: string, default: "https://chatgpt.com" }
+      - { label: "Publish date", name: publishDate, widget: datetime, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Best for", name: bestFor, widget: string, required: false, hint: "Example: Solo, Couples, Friends" }
+      - { label: Type, name: type, widget: string, required: false, hint: "Example: Portrait, Caricature, Cinematic" }
+      - { label: "Upload needed", name: upload, widget: string, required: false, default: "One clear selfie, face visible" }
+      - label: Images
+        name: images
+        widget: list
+        summary: "{{fields.alt}}"
+        hint: "The first image is the main image. The rest appear as thumbnails."
+        fields:
+          - { label: Image, name: src, widget: image }
+          - { label: "Alt text", name: alt, widget: string, required: false }
+      - label: Steps
+        name: steps
+        widget: list
+        default: ["Copy the prompt.", "Upload a clear photo of yourself to your AI image generator.", "Paste the prompt and generate.", "If the face looks off, regenerate rather than editing the prompt."]
+      - { label: "Prompt text", name: prompt, widget: text }
