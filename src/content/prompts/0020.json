@@ -1,0 +1,17 @@
+{
+  "number": "0020",
+  "title": "Prompt 0020",
+  "description": "Title and details coming soon.",
+  "aspect": "4:5",
+  "tool": "ChatGPT or any tool that accepts a reference photo",
+  "toolUrl": "https://chatgpt.com",
+  "publishDate": "2026-12-08",
+  "images": [],
+  "steps": [
+    "Copy the prompt.",
+    "Upload a clear photo of yourself to your AI image generator.",
+    "Paste the prompt and generate.",
+    "If the face looks off, regenerate rather than editing the prompt."
+  ],
+  "prompt": "Prompt text coming soon."
+}

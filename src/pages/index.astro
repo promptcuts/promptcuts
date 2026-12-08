@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { prompts } from '../lib/prompts.js';
+
+// Newest first on the homepage.
+const list = [...prompts].sort((a, b) => b.number.localeCompare(a.number));
+---
+<Base title="PromptCuts — Prompts" description="Free cinematic AI image prompts. Copy one, upload your own photo, generate your version.">
+  <section class="intro">
+    <p class="label">Free prompts · {list.length} published</p>
+    <h1>
+      <span class="word">Copy</span> <span class="word">a</span> <span class="word y">look.</span><br />
+      <span class="word">Make</span> <span class="word">it</span> <span class="word y">yours.</span>
+    </h1>
+  </section>
+
+  <section class="grid">
+    {list.map((p) => (
+      <a class="card" href={`/${p.number}`}>
+        <div class="thumb">
+          {p.images?.[0]?.src
+            ? <img src={p.images[0].src} alt={p.images[0].alt || p.title} loading="lazy" />
+            : <span class="ph">Image coming soon</span>}
+        </div>
+        <div class="card-meta">
+          <span class="card-num mono">{p.number}</span>
+          <span class="card-name">{p.title}</span>
+        </div>
+      </a>
+    ))}
+  </section>
+</Base>
+

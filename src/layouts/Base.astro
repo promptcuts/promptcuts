@@ -1,0 +1,23 @@
+---
+import '../styles/global.css';
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="nav">
+        <a class="brand" href="/">Prompt<span>Cuts</span></a>
+        <slot name="nav-right" />
+      </header>
+      <slot />
+      <footer>© PromptCuts. Upload only photos of yourself or people who have agreed to it.</footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import { prompts } from '../lib/prompts.js';
+
+// One page is built for every published prompt, at /0020, /0021, and so on.
+export function getStaticPaths() {
+  return prompts.map((p) => ({ params: { number: p.number }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const images = p.images?.length ? p.images : [{ src: '', alt: p.title }];
+---
+<Base title={`PromptCuts ${p.number} — ${p.title}`} description={p.description}>
+  <div slot="nav-right" class="mono label">
+    <a href="/" class="back">← All prompts</a>
+  </div>
+
+  <main class="hero">
+    <section>
+      <div class="gallery">
+        <div class="frame">
+          <div class="figure" id="figure">
+            {images[0].src
+              ? <img src={images[0].src} alt={images[0].alt} />
+              : <div class="ph">Image coming soon</div>}
+          </div>
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+        </div>
+
+        {images.length > 1 && (
+          <div class="thumbs" role="group" aria-label="Prompt images">
+            {images.map((img, i) => (
+              <button type="button" class="thumb-btn" data-index={i} aria-current={i === 0 ? 'true' : 'false'} aria-label={`Show image ${i + 1}`}>
+                {img.src
+                  ? <img src={img.src} alt="" />
+                  : <span class="ph">{String(i + 1).padStart(2, '0')}</span>}
+              </button>
+            ))}
+          </div>
+        )}
+        <div class="counter mono" id="counter">{images.length > 1 ? `01 / ${String(images.length).padStart(2, '0')}` : ''}</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="label"><span class="accent">●</span> Prompt <span class="mono">{p.number}</span></div>
+      <h1>{p.title}</h1>
+      <p class="desc">{p.description}</p>
+
+      <div class="panel">
+        <div class="panel-head"><span class="label">Prompt text</span><span class="label mono">{p.prompt.length} chars</span></div>
+        <div class="panel-body"><pre class="prompt-text" id="prompt">{p.prompt}</pre></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="copyBtn" type="button"><span id="copyLabel">Copy prompt</span><svg class="check" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <a class="btn" href={p.toolUrl} target="_blank" rel="noopener">Open ChatGPT ↗</a>
+      </div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+
+      <div class="panel">
+        <div class="panel-head"><span class="label">Settings</span></div>
+        <div class="panel-body tight">
+          <dl class="kv">
+            <dt>Ratio</dt><dd class="accent">{p.aspect}</dd>
+            <dt>Tool</dt><dd>{p.tool}</dd>
+            <dt>Identity</dt><dd>Preserved from upload</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><span class="label">How to use</span></div>
+        <div class="panel-body">
+          <ol class="steps">
+            {p.steps.map((s) => <li>{s}</li>)}
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
+
+
+<script define:vars={{ prompt: p.prompt, count: images.length }}>
+  const btn = document.getElementById('copyBtn');
+  const label = document.getElementById('copyLabel');
+  const btn = document.getElementById('copyBtn');
+  const fb = document.getElementById('feedback');
+  btn?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(prompt);
+      label.textContent = 'Copied';
+      btn.classList.add('done');
+      fb.textContent = 'Prompt copied. Paste it into your AI image generator.';
+    } catch {
+      fb.textContent = 'Copy failed. Select the prompt text and press Ctrl/Cmd+C.';
+    }
+    setTimeout(() => { label.textContent = 'Copy prompt'; btn.classList.remove('done'); }, 2200);
+  });
+
+  // Thumbnails: tapping one swaps it into the main frame.
+  const figure = document.getElementById('figure');
+  const counter = document.getElementById('counter');
+  document.querySelectorAll('.thumb').forEach((t) => {
+    t.addEventListener('click', () => {
+      const i = Number(t.dataset.index);
+      document.querySelectorAll('.thumb').forEach((x, j) => x.setAttribute('aria-current', j === i ? 'true' : 'false'));
+      figure.classList.add('swap');
+      setTimeout(() => {
+        const src = t.querySelector('img');
+        figure.innerHTML = src ? `<img src="${src.src}" alt="" />` : `<div class="ph">${String(i + 1).padStart(2, '0')}</div>`;
+        figure.classList.remove('swap');
+        counter.textContent = `${String(i + 1).padStart(2, '0')} / ${String(count).padStart(2, '0')}`;
+      }, 300);
+    });
+  });
+</script>
