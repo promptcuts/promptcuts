@@ -379,18 +379,21 @@
     const tags = [...new Set(DATA.flatMap(p => p.tags || []))];
     const chips = $("chips");
     chips.innerHTML = "";
-    ["All", ...tags].forEach((t, i) => {
+    chips.style.display = tags.length ? "" : "none";
+    tags.forEach(t => {
       const b = document.createElement("button");
-      b.className = "chip" + (i === 0 ? " on" : ""); b.type = "button"; b.textContent = t;
+      b.className = "chip"; b.type = "button"; b.textContent = t;
       b.addEventListener("click", () => {
+        const on = activeTag !== t;
         chips.querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
-        b.classList.add("on"); activeTag = i === 0 ? "" : t; applyFilter();
+        if (on) b.classList.add("on");
+        activeTag = on ? t : ""; applyFilter();
       });
       chips.appendChild(b);
     });
     const typeChips = $("typeChips");
     typeChips.innerHTML = "";
-    ["All", "Image", "Video"].forEach((t, i) => {
+    ["All", "Image", "Video", "Solo", "Couple", "Group"].forEach((t, i) => {
       const b = document.createElement("button");
       b.className = "chip" + (i === 0 ? " on" : ""); b.type = "button"; b.textContent = t;
       b.addEventListener("click", () => {
@@ -411,12 +414,19 @@
     applyFilter();
   }
 
+  // Image/Video match the Type field; Solo/Couple/Group match tags and text
+  function matchType(t) {
+    if (!activeType) return true;
+    if (activeType === "Image" || activeType === "Video") return t.dataset.output === activeType;
+    return t.dataset.search.includes(activeType.toLowerCase());
+  }
+
   function applyFilter() {
     const term = $("q").value.trim().toLowerCase();
     let n = 0;
     document.querySelectorAll("#grid .tile").forEach(t => {
       const show = (!activeTag || t.dataset.tags.split("|").includes(activeTag))
-        && (!activeType || t.dataset.output === activeType)
+        && matchType(t)
         && (!term || t.dataset.search.includes(term));
       t.style.display = show ? "" : "none";
       if (show) n++;
