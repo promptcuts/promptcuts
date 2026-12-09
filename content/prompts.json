@@ -100,7 +100,24 @@
         "photography",
         "camera"
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/1000080224.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080227.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080225.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080222.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
