@@ -131,14 +131,19 @@
       "number": "0004",
       "featured": false,
       "date": "2026-02-22",
-      "title": "Prompt 0020",
-      "description": "Details for this visual set will appear here once the prompt is ready.",
+      "title": "#04 Varsity Comic Portrait",
+      "description": "A smiling man in a green corduroy varsity jacket with white sleeves and a large \"S\" patch, standing in front of a black-and-white comic-book panel collage of cars, action scenes and a heroine with a pistol.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "bestFor": "To be added",
-      "type": "To be added",
+      "bestFor": "Solo",
+      "type": "Comic",
       "output": "Image",
-      "tags": [],
+      "tags": [
+        "comic",
+        "portrait",
+        "varsity",
+        "cartoon"
+      ],
       "images": [],
       "steps": [
         "Copy the prompt.",
@@ -146,7 +151,7 @@
         "Paste the prompt and generate.",
         "If the face looks off, regenerate rather than editing the prompt."
       ],
-      "prompt": "Prompt text coming soon.",
+      "prompt": "Create an image in 4:5 ratio, with hyper-realistic aesthetics applied to a premium cartoon/cinematographic manga style, combining extreme realism with high-impact illustrated visual language. The face must be identical to that of the photo sent in 103%, maintaining absolute fidelity the original tactical identity: bone structure, skull shape, proportions, intense expression, eyebrows, eyes, nose, mouth, jaw, mustache, hair and capillary volume. No aesthetic change, identity change, artificial smoothing or stylization that mischaracterizes the face. Male character reference pose. Stroke style inspired by high-level realistic cartoon, with well-defined volumes, deep shadows and clean finish. costume: referenced image, with realistic fabric texture, natural folds and precise lighting. Background composed of black and white comic panels, organized in multiple narrative frames, creating depth, visual context and sensation of an expanded universe. The panels should look like action scenes and graphic narrative, with varied perspective and dynamic composition. Professional cinematic lighting, with soft front main light and dramatic contrast, precise face enhancements, controlled shadows, subtle depth of field, extreme sharpness, visible microdetails, premium rendering finish. Maximum quality, high-budget editorial illustration appearance, full focus on the face, strong visual impact, Realism 333%, no readable texts, no watermarks, no distortions, no artifacts.",
       "upload": "To be added"
     }
   ]
