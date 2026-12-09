@@ -38,6 +38,7 @@
   .brand{font-family:"Unbounded","Inter",sans-serif;font-weight:800;font-size:22px;letter-spacing:.01em;text-transform:uppercase;text-decoration:none;justify-self:start;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
   .brand:hover{transform:translateX(4px)}
   .brand span{color:var(--accent)}
+  .logo{display:block;height:46px;width:auto}
   .pill-nav{display:flex;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(18,18,20,.7);backdrop-filter:blur(8px)}
   .pill-nav a{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:7px 14px;border-radius:999px;text-decoration:none;color:var(--muted);transition:color .2s,background .2s}
   .pill-nav a:hover{color:var(--text);background:rgba(255,255,255,.05)}
@@ -161,7 +162,7 @@
   @media (max-width:640px){
     .site-nav{grid-template-columns:auto auto;height:auto;padding:14px 0;gap:10px}
     .site-nav > span{display:none}
-    .brand{font-size:18px}
+    .logo{height:34px}
     .pill-nav a{font-size:10px;padding:6px 10px;letter-spacing:.04em;white-space:nowrap}
     .page-title{font-size:clamp(36px,11vw,60px)}
     .hero-head h1{font-size:clamp(40px,12vw,64px)}
@@ -172,7 +173,7 @@
 <body>
 <div class="wrap">
   <header class="site-nav">
-    <a class="brand" href="/">Prompt<span>Cuts</span></a>
+    <a class="brand" href="/"><img class="logo" src="/logo.png" alt="PromptCuts" width="600" height="201"></a>
     <nav class="pill-nav" aria-label="Main">
       <a href="/" data-nav="home">Home</a>
       <a href="/gallery" data-nav="gallery">Prompt gallery</a>
@@ -226,7 +227,7 @@
         <h2>Details</h2>
         <dl class="kv">
           <dt>Ratio</dt><dd class="accent" id="fRatio"></dd>
-          <dt>Tool</dt><dd>ChatGPT</dd>
+          <dt>Model</dt><dd>ChatGPT</dd>
           <dt>Best for</dt><dd id="fBest"></dd>
           <dt>Type</dt><dd id="fType"></dd>
           <dt>Upload needed</dt><dd id="fUpload"></dd>
