@@ -273,7 +273,6 @@
           <dt>Model</dt><dd>ChatGPT</dd>
           <dt>Best for</dt><dd id="fBest"></dd>
           <dt>Style</dt><dd id="fType"></dd>
-          <dt>Upload needed</dt><dd id="fUpload"></dd>
           <dt>Type</dt><dd id="fOutput"></dd>
         </dl>
         <div class="prompt-box"><pre id="pPrompt"></pre></div>
@@ -391,7 +390,7 @@
     grid.innerHTML = "";
     DATA.forEach(p => {
       const t = tile(p);
-      t.dataset.search = `${p.title} ${(p.tags || []).join(" ")} ${p.number}`.toLowerCase();
+      t.dataset.search = [p.title, (p.tags || []).join(" "), p.number, p.type, p.output, p.bestFor].filter(Boolean).join(" | ").toLowerCase();
       t.dataset.tags = (p.tags || []).join("|");
       grid.appendChild(t);
     });
@@ -420,7 +419,6 @@
     $("fRatio").textContent = p.aspect || "4:5";
     $("fBest").textContent = p.bestFor || "";
     $("fType").textContent = p.type || "";
-    $("fUpload").textContent = p.upload || "";
     $("fOutput").textContent = p.output || "";
     $("pPrompt").textContent = p.prompt || "";
     $("toolLink").href = p.toolUrl || "https://chatgpt.com";
