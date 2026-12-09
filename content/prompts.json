@@ -3,6 +3,7 @@
     {
       "number": "0023",
       "featured": false,
+      "date": "",
       "title": "Prompt 0023",
       "description": "Details for this visual set will appear here once the prompt is ready.",
       "aspect": "4:5",
@@ -24,6 +25,7 @@
     {
       "number": "0022",
       "featured": true,
+      "date": "2026-11-03",
       "title": "#19 Midnight Noir",
       "description": "A cinematic teal portrait. Copy the prompt, upload your own photo, and generate your version.",
       "aspect": "4:5",
@@ -62,6 +64,7 @@
     {
       "number": "0021",
       "featured": false,
+      "date": "",
       "title": "Prompt 0021",
       "description": "Details for this visual set will appear here once the prompt is ready.",
       "aspect": "4:5",
@@ -83,6 +86,7 @@
     {
       "number": "0020",
       "featured": false,
+      "date": "2026-11-02",
       "title": "Prompt 0020",
       "description": "Details for this visual set will appear here once the prompt is ready.",
       "aspect": "4:5",
