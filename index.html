@@ -168,6 +168,8 @@
     .hero-head h1{font-size:clamp(40px,12vw,64px)}
   }
   .media-link{display:block;width:100%;height:100%;cursor:pointer}
+  .featured{transition:opacity .35s ease}
+  .featured.swap{opacity:0}
   /* ---- Intro loader (first visit) ---- */
   #intro{position:fixed;inset:0;z-index:100;background:#0a0b0d;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .6s ease,visibility .6s}
   #intro.out{opacity:0;visibility:hidden}
@@ -325,20 +327,40 @@
     document.querySelectorAll(".pill-nav a").forEach(a => a.classList.toggle("on", a.dataset.nav === which));
   }
 
-  function renderHome() {
-    const feat = DATA.find(p => p.featured) || DATA[0];
-    show("home"); setNav("home");
-    document.title = "PromptCuts";
-    if (!feat) return;
-    $("featEyebrow").textContent = `Featured prompt · ${feat.number}`;
-    $("featTitle").textContent = feat.title;
-    $("featSub").textContent = feat.description || "";
-    $("featActions").innerHTML = `<a class="btn primary" href="/${esc(feat.number)}">Open prompt →</a><a class="btn" href="/gallery">All prompts</a>`;
-    const media = $("featMedia");
-    media.innerHTML = `<a class="media-link" href="/${esc(feat.number)}" aria-label="Open prompt ${esc(feat.number)}">${coverOrPh(feat)}</a>`;
+  // Homepage hero rotates through all prompts every 3 seconds.
+  // The featured prompt (featured: true in the editor) is shown first.
+  let heroTimer = null;
+
+  function paintHero(p) {
+    $("featEyebrow").textContent = `Featured prompt · ${p.number}`;
+    $("featTitle").textContent = p.title;
+    $("featSub").textContent = p.description || "";
+    $("featActions").innerHTML = `<a class="btn primary" href="/${esc(p.number)}">Open prompt →</a><a class="btn" href="/gallery">All prompts</a>`;
+    $("featMedia").innerHTML = `<a class="media-link" href="/${esc(p.number)}" aria-label="Open prompt ${esc(p.number)}">${coverOrPh(p)}</a>`;
     const grid = $("homeGrid");
     grid.innerHTML = "";
-    DATA.filter(p => p !== feat).forEach(p => grid.appendChild(tile(p)));
+    DATA.filter(x => x !== p).forEach(x => grid.appendChild(tile(x)));
+  }
+
+  function renderHome() {
+    show("home"); setNav("home");
+    document.title = "PromptCuts";
+    const feat = DATA.find(p => p.featured) || DATA[0];
+    if (!feat) return;
+    const order = [feat, ...DATA.filter(p => p !== feat)];
+    let idx = 0;
+    paintHero(order[0]);
+    if (order.length < 2) return;
+    heroTimer = setInterval(() => {
+      const hero = document.querySelector("#home .featured");
+      hero.classList.add("swap");
+      setTimeout(() => {
+        if (!$("home").classList.contains("active")) return;
+        idx = (idx + 1) % order.length;
+        paintHero(order[idx]);
+        hero.classList.remove("swap");
+      }, 350);
+    }, 3000);
   }
 
   function tile(p) {
@@ -432,6 +454,7 @@
   }
 
   function route() {
+    clearInterval(heroTimer);
     const path = location.pathname.replace(/\/+$/, "") || "/";
     const m = path.match(/^\/(\d{4})$/);
     const p = m ? DATA.find(x => x.number === m[1]) : null;
