@@ -144,7 +144,28 @@
         "varsity",
         "cartoon"
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/04/1000080242.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/04/1000080250.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/04/1000080232.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/04/1000080234.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/04/1000080238.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
