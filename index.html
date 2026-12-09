@@ -247,6 +247,7 @@
       <p class="lede" id="lede"></p>
     </div>
     <div class="search"><input id="q" type="search" placeholder="Search by style, mood, keyword..." aria-label="Search prompts"></div>
+    <div class="chips" id="typeChips"></div>
     <div class="chips" id="chips"></div>
     <p class="count mono" id="count"></p>
     <section class="gallery-grid" id="grid"></section>
@@ -318,6 +319,7 @@
 
   let DATA = [];
   let activeTag = "";
+  let activeType = "";
 
   // ---- Routing: clean paths served by vercel.json rewrites ----
   function show(id) {
@@ -386,12 +388,24 @@
       });
       chips.appendChild(b);
     });
+    const typeChips = $("typeChips");
+    typeChips.innerHTML = "";
+    ["All", "Image", "Video"].forEach((t, i) => {
+      const b = document.createElement("button");
+      b.className = "chip" + (i === 0 ? " on" : ""); b.type = "button"; b.textContent = t;
+      b.addEventListener("click", () => {
+        typeChips.querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
+        b.classList.add("on"); activeType = i === 0 ? "" : t; applyFilter();
+      });
+      typeChips.appendChild(b);
+    });
     const grid = $("grid");
     grid.innerHTML = "";
     DATA.forEach(p => {
       const t = tile(p);
       t.dataset.search = [p.title, (p.tags || []).join(" "), p.number, p.type, p.output, p.bestFor].filter(Boolean).join(" | ").toLowerCase();
       t.dataset.tags = (p.tags || []).join("|");
+      t.dataset.output = p.output || "";
       grid.appendChild(t);
     });
     applyFilter();
@@ -401,7 +415,9 @@
     const term = $("q").value.trim().toLowerCase();
     let n = 0;
     document.querySelectorAll("#grid .tile").forEach(t => {
-      const show = (!activeTag || t.dataset.tags.split("|").includes(activeTag)) && (!term || t.dataset.search.includes(term));
+      const show = (!activeTag || t.dataset.tags.split("|").includes(activeTag))
+        && (!activeType || t.dataset.output === activeType)
+        && (!term || t.dataset.search.includes(term));
       t.style.display = show ? "" : "none";
       if (show) n++;
     });
