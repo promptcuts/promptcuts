@@ -29,9 +29,9 @@ collections:
               - { name: aspect, label: Ratio, widget: string, default: "4:5" }
               - { name: toolUrl, label: Tool link, widget: string, default: "https://chatgpt.com" }
               - { name: bestFor, label: "Best for", widget: string, required: false }
-              - { name: type, label: Type, widget: string, required: false }
+              - { name: type, label: Style, widget: string, required: false }
               - { name: upload, label: "Upload needed", widget: string, required: false }
-              - { name: output, label: "Image or Video", widget: select, options: ["Image", "Video"], default: "Image", required: false }
+              - { name: output, label: "Type", widget: select, options: ["Image", "Video"], default: "Image", required: false }
               - { name: tags, label: Tags, widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
               - name: images
                 label: "Photos (upload about 1200 px wide)"
