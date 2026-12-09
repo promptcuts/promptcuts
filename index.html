@@ -167,10 +167,50 @@
     .page-title{font-size:clamp(36px,11vw,60px)}
     .hero-head h1{font-size:clamp(40px,12vw,64px)}
   }
+  /* ---- Intro loader (first visit) ---- */
+  #intro{position:fixed;inset:0;z-index:100;background:#0a0b0d;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .6s ease,visibility .6s}
+  #intro.out{opacity:0;visibility:hidden}
+  #intro .corner{position:absolute;width:46px;height:46px;border:1px solid rgba(255,255,255,.35)}
+  #intro .c1{top:24px;left:24px;border-right:0;border-bottom:0}
+  #intro .c2{top:24px;right:24px;border-left:0;border-bottom:0}
+  #intro .c3{bottom:24px;left:24px;border-right:0;border-top:0}
+  #intro .c4{bottom:24px;right:24px;border-left:0;border-top:0}
+  #intro .skip{position:absolute;top:22px;right:22px;background:#15171b;border:1px solid rgba(255,255,255,.18);color:#e9ecef;border-radius:999px;padding:12px 22px;font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.18em;cursor:pointer}
+  #intro .skip:hover{border-color:#c6ff3d;color:#c6ff3d}
+  #intro .mark{width:88px;height:88px;border-radius:22px;background:#c6ff3d;display:grid;place-items:center;font-size:40px;color:#0a0b0d;animation:introPop .7s cubic-bezier(.2,.8,.2,1) both}
+  #intro .status{margin-top:64px;display:flex;align-items:center;gap:14px;font:400 14px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.22em;color:#9aa0a6}
+  #intro .status b{color:#c6ff3d;font-weight:400}
+  #intro .dot{width:8px;height:8px;border-radius:50%;background:#c6ff3d;box-shadow:0 0 12px #c6ff3d;animation:blink 1s steps(2) infinite}
+  #intro .bar{width:min(330px,70vw);height:2px;background:#26292e;margin-top:22px;overflow:hidden}
+  #intro .bar i{display:block;height:100%;width:0;background:#c6ff3d;transition:width .14s linear}
+  @keyframes introPop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+  @keyframes blink{50%{opacity:.2}}
+
+  /* ---- Pixel wipe + title reveal (prompt pages) ---- */
+  #wipe{position:fixed;inset:0;z-index:90;pointer-events:none;display:none;background:transparent}
+  #wipe.on{display:block}
+  #wipe .cell{position:absolute;background:#0a0b0d;animation:cellIn .5s steps(2) both}
+  #wipe .cell.lime{background:#c6ff3d}
+  #wipe .cell.out{animation:cellOut .45s steps(2) both}
+  @keyframes cellIn{from{opacity:0}to{opacity:1}}
+  @keyframes cellOut{from{opacity:1}to{opacity:0}}
+  #wipe .reveal{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+  #wipe .reveal h2{font:700 clamp(40px,8vw,112px)/.95 "Inter",system-ui,sans-serif;letter-spacing:-.03em;color:#f5f7f2;margin:0;opacity:0;transform:translateY(24px);animation:titleUp .6s cubic-bezier(.2,.8,.2,1) .25s forwards}
+  #wipe .reveal .path{position:absolute;left:50%;bottom:22%;transform:translateX(-50%);font:400 13px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:#c6ff3d;opacity:0;animation:fadeIn .4s ease .5s forwards;white-space:nowrap}
+  @keyframes titleUp{to{opacity:1;transform:none}}
+  @keyframes fadeIn{to{opacity:1}}
   @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+  <button class="skip" id="introSkip" type="button">SKIP →</button>
+  <div class="mark">✦</div>
+  <div class="status"><span class="dot"></span><span>LOADING THE MODEL</span><span>|</span><span>STEP <b id="introStep">01/28</b></span></div>
+  <div class="bar"><i id="introBar"></i></div>
+</div>
+<div id="wipe" aria-hidden="true"></div>
 <div class="wrap">
   <header class="site-nav">
     <a class="brand" href="/"><img class="logo" src="/logo.png" alt="PromptCuts" width="600" height="201"></a>
@@ -413,12 +453,81 @@
     } catch {}
   });
 
+  // ---- Transitions ----
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function playWipe(title, path, done) {
+    const wipe = $("wipe");
+    if (reduceMotion) { done(); return; }
+    wipe.innerHTML = "";
+    const cols = Math.ceil(innerWidth / 60), rows = Math.ceil(innerHeight / 60);
+    const cw = innerWidth / cols, ch = innerHeight / rows;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      const d = document.createElement("i");
+      d.className = "cell" + (Math.random() < 0.12 ? " lime" : "");
+      d.style.cssText = `left:${c * cw}px;top:${r * ch}px;width:${cw + 1}px;height:${ch + 1}px;animation-delay:${((c + r) / (cols + rows) * 0.35 + Math.random() * 0.1).toFixed(3)}s`;
+      wipe.appendChild(d);
+    }
+    wipe.classList.add("on");
+    // Cover the page, swap content underneath, then reveal the title
+    setTimeout(() => {
+      done();
+      const rv = document.createElement("div");
+      rv.className = "reveal";
+      rv.innerHTML = `<h2>${esc(title)}</h2><span class="path">${esc(path)}</span>`;
+      wipe.appendChild(rv);
+      setTimeout(() => {
+        wipe.querySelectorAll(".cell").forEach((d, i) => {
+          d.classList.remove("lime"); d.classList.add("out");
+          d.style.animationDelay = `${(i % 17) * 0.012}s`;
+        });
+        rv.style.transition = "opacity .3s"; rv.style.opacity = "0";
+        setTimeout(() => { wipe.classList.remove("on"); wipe.innerHTML = ""; }, 700);
+      }, 1100);
+    }, 650);
+  }
+
+  function routeWithTransition() {
+    const path = location.pathname.replace(/\/+$/, "") || "/";
+    const m = path.match(/^\/(\d{4})$/);
+    const p = m ? DATA.find(x => x.number === m[1]) : null;
+    if (p) playWipe(p.title, `/${p.number}`, () => renderPrompt(p));
+    else route();
+  }
+
+  // Intro loader: plays once per browser session on the first visit
+  function runIntro(after) {
+    const intro = $("intro");
+    if (sessionStorage.getItem("pc-intro-done") || reduceMotion) {
+      intro.style.display = "none"; after(); return;
+    }
+    let step = 1, pct = 0, finished = false;
+    const finish = () => {
+      if (finished) return; finished = true;
+      sessionStorage.setItem("pc-intro-done", "1");
+      intro.classList.add("out");
+      after();
+    };
+    $("introSkip").addEventListener("click", finish);
+    const timer = setInterval(() => {
+      pct += 100 / 28 * (0.6 + Math.random() * 0.8);
+      step = Math.min(28, Math.max(step + 1, Math.floor(pct * 28 / 100)));
+      $("introStep").textContent = String(Math.min(step, 28)).padStart(2, "0") + "/28";
+      $("introBar").style.width = Math.min(100, pct) + "%";
+      if (pct >= 100) { clearInterval(timer); setTimeout(finish, 350); }
+    }, 90);
+  }
+
   // ---- Start ----
   fetch("/content/prompts.json", { cache: "no-cache" })
     .then(r => r.json())
     .then(j => {
       DATA = (j.prompts || []).slice().sort((a, b) => b.number.localeCompare(a.number));
-      route();
+      runIntro(() => {
+        route();
+        const path = location.pathname.replace(/\/+$/, "") || "/";
+        if (path.match(/^\/(\d{4})$/)) playWipe(DATA.find(x => x.number === path.slice(1))?.title || "", path, () => {});
+      });
     })
     .catch(() => {
       $("featTitle").textContent = "Could not load prompts";
@@ -432,7 +541,9 @@
     if (!a.pathname.startsWith("/") || a.pathname.startsWith("/admin")) return;
     e.preventDefault();
     history.pushState({}, "", a.pathname);
-    if (DATA.length) route();
+    if (!DATA.length) return;
+    const isPrompt = /^\/\d{4}$/.test(a.pathname);
+    if (isPrompt) routeWithTransition(); else route();
   });
 </script>
 </body>
