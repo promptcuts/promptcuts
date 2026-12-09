@@ -274,6 +274,7 @@
           <dt>Best for</dt><dd id="fBest"></dd>
           <dt>Type</dt><dd id="fType"></dd>
           <dt>Upload needed</dt><dd id="fUpload"></dd>
+          <dt>Image or Video</dt><dd id="fOutput"></dd>
         </dl>
         <div class="prompt-box"><pre id="pPrompt"></pre></div>
         <button class="btn primary wide" id="copyBtn" type="button" style="margin-top:16px">
@@ -420,6 +421,7 @@
     $("fBest").textContent = p.bestFor || "";
     $("fType").textContent = p.type || "";
     $("fUpload").textContent = p.upload || "";
+    $("fOutput").textContent = p.output || "";
     $("pPrompt").textContent = p.prompt || "";
     $("toolLink").href = p.toolUrl || "https://chatgpt.com";
     $("tagRow").innerHTML = (p.tags || []).map(t => `<span class="tagpill">${esc(t)}</span>`).join("");
