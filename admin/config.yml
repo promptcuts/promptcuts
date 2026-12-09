@@ -30,7 +30,6 @@ collections:
               - { name: toolUrl, label: Tool link, widget: string, default: "https://chatgpt.com" }
               - { name: bestFor, label: "Best for", widget: string, required: false }
               - { name: type, label: Style, widget: string, required: false }
-              - { name: upload, label: "Upload needed", widget: string, required: false }
               - { name: output, label: "Type", widget: select, options: ["Image", "Video"], default: "Image", required: false }
               - { name: tags, label: Tags, widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
               - name: images
