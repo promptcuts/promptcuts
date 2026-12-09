@@ -167,6 +167,7 @@
     .page-title{font-size:clamp(36px,11vw,60px)}
     .hero-head h1{font-size:clamp(40px,12vw,64px)}
   }
+  .media-link{display:block;width:100%;height:100%;cursor:pointer}
   /* ---- Intro loader (first visit) ---- */
   #intro{position:fixed;inset:0;z-index:100;background:#0a0b0d;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .6s ease,visibility .6s}
   #intro.out{opacity:0;visibility:hidden}
@@ -296,7 +297,7 @@
         <div class="step-card"><span class="step-num">04</span><h4>Paste and generate</h4><p>Paste the prompt, send it, and wait for your image. If the face looks off, generate again.</p></div>
       </div>
     </section>
-    <p class="count mono" style="font-weight:700;color:#c6ff3d">More like this</p>
+    <p class="count mono" style="font-weight:800;color:#c6ff3d;font-size:clamp(22px,3vw,34px);letter-spacing:.04em;margin-top:56px">More like this</p>
     <div class="gallery-grid" id="promptMore"></div>
   </section>
 
@@ -334,7 +335,7 @@
     $("featSub").textContent = feat.description || "";
     $("featActions").innerHTML = `<a class="btn primary" href="/${esc(feat.number)}">Open prompt →</a><a class="btn" href="/gallery">All prompts</a>`;
     const media = $("featMedia");
-    media.innerHTML = coverOrPh(feat);
+    media.innerHTML = `<a class="media-link" href="/${esc(feat.number)}" aria-label="Open prompt ${esc(feat.number)}">${coverOrPh(feat)}</a>`;
     const grid = $("homeGrid");
     grid.innerHTML = "";
     DATA.filter(p => p !== feat).forEach(p => grid.appendChild(tile(p)));
