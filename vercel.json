@@ -1,6 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/gallery", "destination": "/index.html" },
-    { "source": "/:number(\\d{4})", "destination": "/index.html" }
-  ]
-}
