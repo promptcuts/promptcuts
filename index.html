@@ -577,7 +577,9 @@
   fetch("/content/prompts.json", { cache: "no-cache" })
     .then(r => r.json())
     .then(j => {
-      DATA = (j.prompts || []).slice().sort((a, b) => b.number.localeCompare(a.number));
+      // Newest date first; prompts without a date go last. Ties fall back to number.
+      const when = p => (p.date ? Date.parse(p.date) : NaN) || 0;
+      DATA = (j.prompts || []).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
       runIntro(() => {
         route();
         const path = location.pathname.replace(/\/+$/, "") || "/";
