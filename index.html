@@ -296,6 +296,8 @@
         <div class="step-card"><span class="step-num">04</span><h4>Paste and generate</h4><p>Paste the prompt, send it, and wait for your image. If the face looks off, generate again.</p></div>
       </div>
     </section>
+    <p class="count mono">More like this</p>
+    <div class="gallery-grid" id="promptMore"></div>
   </section>
 
   <footer>© PromptCuts. Upload only photos of yourself or people who have agreed to it.</footer>
@@ -422,6 +424,9 @@
       thumbs.appendChild(b);
     });
     window.__current = p;
+    const more = $("promptMore");
+    more.innerHTML = "";
+    DATA.filter(x => x !== p).forEach(x => more.appendChild(tile(x)));
     window.scrollTo(0, 0);
   }
 
