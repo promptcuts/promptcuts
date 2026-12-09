@@ -1,0 +1,41 @@
+backend:
+  name: github
+  repo: promptcuts/promptcuts
+  branch: main
+  base_url: https://sveltia-cms-auth.promptcuts.workers.dev
+  auth_endpoint: auth
+
+media_folder: prompts/uploads
+public_folder: /prompts/uploads
+
+collections:
+  - name: prompts
+    label: Prompts
+    file: content/prompts.json
+    format: json
+    fields:
+      - name: prompts
+        label: Prompts
+        widget: list
+        summary: "{{fields.number}} · {{fields.title}}"
+        fields:
+          - { name: number, label: "Number (4 digits, e.g. 0023)", widget: string, pattern: ['^\d{4}$', 'Use exactly 4 digits'] }
+          - { name: featured, label: "Show on homepage as featured", widget: boolean, default: false }
+          - { name: title, label: Title, widget: string }
+          - { name: description, label: Description, widget: text }
+          - { name: aspect, label: Ratio, widget: string, default: "4:5" }
+          - { name: toolUrl, label: Tool link, widget: string, default: "https://chatgpt.com" }
+          - { name: bestFor, label: "Best for", widget: string, required: false }
+          - { name: type, label: Type, widget: string, required: false }
+          - { name: upload, label: "Upload needed", widget: string, required: false }
+          - { name: tags, label: Tags, widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
+          - name: images
+            label: "Photos (upload about 1200 px wide)"
+            widget: list
+            required: false
+            summary: "{{fields.alt}}"
+            fields:
+              - { name: src, label: Photo, widget: image }
+              - { name: alt, label: "Description", widget: string, required: false }
+          - { name: steps, label: "How to use steps", widget: list, required: false, field: { name: step, label: Step, widget: string } }
+          - { name: prompt, label: "Prompt text (what visitors copy)", widget: text }
