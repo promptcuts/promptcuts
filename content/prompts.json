@@ -83,17 +83,23 @@
       "upload": "One clear selfie, face visible"
     },
     {
-      "number": "0021",
+      "number": "0003",
       "featured": false,
-      "date": "",
-      "title": "Prompt 0021",
-      "description": "Details for this visual set will appear here once the prompt is ready.",
+      "date": "2026-02-19",
+      "title": "Papparazzi Spotlight",
+      "description": "A black-and-white portrait of a man in sunglasses, surrounded by photographers raising cameras with bright flashes. The night-time crowd frames him in a tight, dramatic circle.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "bestFor": "To be added",
-      "type": "To be added",
+      "bestFor": "Solo",
+      "type": "Monochrome",
       "output": "Image",
-      "tags": [],
+      "tags": [
+        "papparazzi",
+        "sunglasses",
+        "night",
+        "photography",
+        "camera"
+      ],
       "images": [],
       "steps": [
         "Copy the prompt.",
@@ -101,7 +107,7 @@
         "Paste the prompt and generate.",
         "If the face looks off, regenerate rather than editing the prompt."
       ],
-      "prompt": "Prompt text coming soon.",
+      "prompt": "Using the uploaded photo strictly as the facial identity reference, preserve EXACT facial structure, bone structure, jawline, eye shape, nose shape, eyebrow thickness, facial proportions, skin tone, beard pattern, asymmetry and likeness. Do NOT beautify. Do NOT change age. Do NOT stylize the face. Maintain 100% identity accuracy. Create a dramatic black-and-white cinematic portrait of the same man standing calmly in the center of a chaotic paparazzi crowd. Composition: subject centered and in sharp focus. Surrounding him are multiple photographers holding vintage and modern cameras, filling the frame from all sides, arms raised with cameras pointing toward him. Pose: standing still, composed and confident. Neutral expression. Slightly dominant presence. Wearing dark sunglasses. Minimal head tilt. Shoulders relaxed but powerful stance. Environment: tightly packed paparazzi crowd, cameras overlapping in foreground and background, layered depth with at least 3–4 levels of photographers. Some cameras partially blocking frame edges. Lighting: high-contrast flash photography look. Harsh direct flash bursts illuminating the subject’s face. Deep shadows in background. Strong highlights. Occasional light bloom from flash. Lens: 85mm cinematic portrait lens, shallow depth of field, subject razor sharp, foreground cameras slightly blurred.\nColor grade: monochrome black and white, strong contrast, rich blacks, subtle film grain, editorial fashion magazine look. Mood: fame, pressure, celebrity aura, composed masculinity in chaos. Aspect ratio: vertical 4:5. Avoid AI-art look, avoid cartoon style, avoid over-smoothing skin, avoid unrealistic symmetry.\nUltra-realistic, high-detail, professional editorial photography.",
       "upload": "To be added"
     },
     {
