@@ -32,7 +32,7 @@ collections:
               - { name: bestFor, label: "Best for", widget: string, required: false }
               - { name: type, label: Style, widget: string, required: false }
               - { name: output, label: "Type", widget: select, options: ["Image", "Video"], default: "Image", required: false }
-              - { name: tags, label: "Tags (type all at once, separated by commas)", widget: string, required: false }
+              - { name: tags, label: Tags, widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
               - name: images
                 label: "Photos (upload about 1200 px wide)"
                 widget: list
@@ -41,14 +41,5 @@ collections:
                 fields:
                   - { name: src, label: Photo, widget: image }
                   - { name: alt, label: "Description", widget: string, required: false }
-              - name: steps
-                label: "How to use steps"
-                widget: list
-                required: false
-                default:
-                  - "Copy the prompt."
-                  - "Upload a clear photo of yourself to your AI image generator."
-                  - "Paste the prompt and generate."
-                  - "If the face looks off, regenerate rather than editing the prompt."
-                field: { name: step, label: Step, widget: string }
+              - { name: steps, label: "How to use steps", widget: list, required: false, field: { name: step, label: Step, widget: string } }
               - { name: prompt, label: "Prompt text (what visitors copy)", widget: text }
