@@ -400,12 +400,19 @@
     grid.innerHTML = "";
     DATA.forEach(p => {
       const t = tile(p);
-      t.dataset.search = [p.title, (p.tags || []).join(" "), p.number, p.type, p.output, p.bestFor].filter(Boolean).join(" | ").toLowerCase();
-      t.dataset.tags = (p.tags || []).join("|");
+      t.dataset.search = [p.title, tagsOf(p).join(" "), p.number, p.type, p.output, p.bestFor].filter(Boolean).join(" | ").toLowerCase();
+      t.dataset.tags = tagsOf(p).join("|");
       t.dataset.output = p.output || "";
       grid.appendChild(t);
     });
     applyFilter();
+  }
+
+  // Tags can be a list or one comma-separated string from the editor; always return a clean list
+  function tagsOf(p) {
+    const t = p.tags;
+    const arr = Array.isArray(t) ? t : String(t || "").split(",");
+    return arr.map(s => String(s).trim()).filter(Boolean);
   }
 
   // Image/Video match the Type field; Solo/Couple/Group match tags and text
@@ -431,7 +438,8 @@
   function renderPrompt(p) {
     show("prompt"); setNav("");
     document.title = `PromptCuts ${p.number} — ${p.title}`;
-    const images = (p.images && p.images.length) ? p.images : [];
+    // Ignore empty or malformed image entries saved from the editor
+    const images = (Array.isArray(p.images) ? p.images : []).filter(i => i && i.src);
     $("crumbTitle").textContent = p.title;
     $("pTitle").textContent = p.title;
     $("refs").textContent = images.length > 1 ? `${images.length} reference frames` : (images.length ? "1 reference frame" : "");
@@ -441,7 +449,7 @@
     $("fOutput").textContent = p.output || "";
     $("pPrompt").textContent = p.prompt || "";
     $("toolLink").href = p.toolUrl || "https://chatgpt.com";
-    $("tagRow").innerHTML = (p.tags || []).map(t => `<span class="tagpill">${esc(t)}</span>`).join("");
+    $("tagRow").innerHTML = tagsOf(p).map(t => `<span class="tagpill">${esc(t)}</span>`).join("");
     $("copyLabel").textContent = "Copy prompt";
     $("copyBtn").classList.remove("done");
     $("feedback").textContent = "";
@@ -573,9 +581,12 @@
         if (path.match(/^\/(\d{4})$/)) playWipe(DATA.find(x => x.number === path.slice(1))?.title || "", path, () => {});
       });
     })
-    .catch(() => {
-      $("featTitle").textContent = "Could not load prompts";
-      show("home");
+    .catch(err => {
+      console.error("PromptCuts load error:", err);
+      if (!DATA.length) {
+        $("featTitle").textContent = "Could not load prompts";
+        show("home");
+      }
     });
   window.addEventListener("popstate", () => { if (DATA.length) route(); });
   // Intercept internal links so navigation stays in the same page
