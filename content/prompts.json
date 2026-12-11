@@ -11,11 +11,7 @@
       "bestFor": "Solo",
       "type": "Graffiti",
       "output": "Image",
-      "tags": [
-        "poster",
-        "portrait",
-        "torn paper"
-      ],
+      "tags": "poster",
       "images": [
         {
           "src": "/prompts/uploads/1000080184.jpg",
@@ -47,14 +43,14 @@
       "number": "0019",
       "featured": true,
       "date": "2026-11-03",
-      "title": "#19 Midnight Noir",
-      "description": "A cinematic teal portrait. Copy the prompt, upload your own photo, and generate your version.",
+      "title": "#19 Teal Leather Noir",
+      "description": "Turns your photo into a moody cinematic portrait with teal and green lighting, a black leather jacket and a dark backdrop, for a stern, intense look.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
       "bestFor": "Solo",
       "type": "Cinematic portrait",
       "output": "Image",
-      "tags": [],
+      "tags": "portrait, close-up, leather jacket, teal, green light, dark background, dramatic, moody, solo",
       "images": [
         {
           "src": "/prompts/0022/01.jpg",
@@ -93,13 +89,7 @@
       "bestFor": "Solo",
       "type": "Monochrome",
       "output": "Image",
-      "tags": [
-        "papparazzi",
-        "sunglasses",
-        "night",
-        "photography",
-        "camera"
-      ],
+      "tags": "papparazzi",
       "images": [
         {
           "src": "/prompts/uploads/1000080224.png",
@@ -138,12 +128,7 @@
       "bestFor": "Solo",
       "type": "Comic",
       "output": "Image",
-      "tags": [
-        "comic",
-        "portrait",
-        "varsity",
-        "cartoon"
-      ],
+      "tags": "comic",
       "images": [
         {
           "src": "/prompts/uploads/04/1000080242.png",
