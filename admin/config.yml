@@ -41,5 +41,14 @@ collections:
                 fields:
                   - { name: src, label: Photo, widget: image }
                   - { name: alt, label: "Description", widget: string, required: false }
-              - { name: steps, label: "How to use steps", widget: list, required: false, field: { name: step, label: Step, widget: string } }
+              - name: steps
+                label: "How to use steps"
+                widget: list
+                required: false
+                default:
+                  - "Copy the prompt."
+                  - "Upload a clear photo of yourself to your AI image generator."
+                  - "Paste the prompt and generate."
+                  - "If the face looks off, regenerate rather than editing the prompt."
+                field: { name: step, label: Step, widget: string }
               - { name: prompt, label: "Prompt text (what visitors copy)", widget: text }
