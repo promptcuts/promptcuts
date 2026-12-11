@@ -32,7 +32,7 @@ collections:
               - { name: bestFor, label: "Best for", widget: string, required: false }
               - { name: type, label: Style, widget: string, required: false }
               - { name: output, label: "Type", widget: select, options: ["Image", "Video"], default: "Image", required: false }
-              - { name: tags, label: Tags, widget: list, required: false, field: { name: tag, label: Tag, widget: string } }
+              - { name: tags, label: "Tags (type all at once, separated by commas)", widget: string, required: false }
               - name: images
                 label: "Photos (upload about 1200 px wide)"
                 widget: list
