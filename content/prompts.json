@@ -24,7 +24,7 @@
     {
       "number": "0019",
       "featured": true,
-      "title": "Midnight Noir",
+      "title": "Teal Leather Noir",
       "description": "A cinematic black-and-white portrait. Copy the prompt, upload your own photo, and generate your version.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
@@ -57,66 +57,6 @@
         "If the face looks off, regenerate rather than editing the prompt."
       ],
       "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks."
-    },
-    {
-      "number": "0020",
-      "featured": false,
-      "title": "Prompt 0020",
-      "description": "Details for this visual set will appear here once the prompt is ready.",
-      "aspect": "4:5",
-      "toolUrl": "https://chatgpt.com",
-      "tags": [],
-      "bestFor": "To be added",
-      "type": "To be added",
-      "upload": "To be added",
-      "images": [],
-      "steps": [
-        "Copy the prompt.",
-        "Upload a clear photo of yourself to your AI image generator.",
-        "Paste the prompt and generate.",
-        "If the face looks off, regenerate rather than editing the prompt."
-      ],
-      "prompt": "Prompt text coming soon."
-    },
-    {
-      "number": "0021",
-      "featured": false,
-      "title": "Prompt 0021",
-      "description": "Details for this visual set will appear here once the prompt is ready.",
-      "aspect": "4:5",
-      "toolUrl": "https://chatgpt.com",
-      "tags": [],
-      "bestFor": "To be added",
-      "type": "To be added",
-      "upload": "To be added",
-      "images": [],
-      "steps": [
-        "Copy the prompt.",
-        "Upload a clear photo of yourself to your AI image generator.",
-        "Paste the prompt and generate.",
-        "If the face looks off, regenerate rather than editing the prompt."
-      ],
-      "prompt": "Prompt text coming soon."
-    },
-    {
-      "number": "0023",
-      "featured": false,
-      "title": "Prompt 0023",
-      "description": "Details for this visual set will appear here once the prompt is ready.",
-      "aspect": "4:5",
-      "toolUrl": "https://chatgpt.com",
-      "tags": [],
-      "bestFor": "To be added",
-      "type": "To be added",
-      "upload": "To be added",
-      "images": [],
-      "steps": [
-        "Copy the prompt.",
-        "Upload a clear photo of yourself to your AI image generator.",
-        "Paste the prompt and generate.",
-        "If the face looks off, regenerate rather than editing the prompt."
-      ],
-      "prompt": "Prompt text coming soon."
     }
   ]
 }
