@@ -12,7 +12,24 @@
       "type": "Graffiti",
       "output": "Image",
       "tags": "poster, graffiti, scribble, yellow red, torn paper, portrait, bold, high contrast, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/1000080184.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080176.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080172.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080170.jpg",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
