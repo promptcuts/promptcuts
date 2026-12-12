@@ -130,7 +130,24 @@
       "type": "Painterly",
       "output": "Image",
       "tags": "newspaper, collage, ink splash, orange, blue, painterly, aviator sunglasses, portrait, artistic, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/Dhanush.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/Surya.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
