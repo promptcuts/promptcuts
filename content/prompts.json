@@ -8,28 +8,11 @@
       "description": "Turns your photo into a bold yellow and red scribble poster, with torn paper lines across the face and handwritten red text of your choice.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
+      "tags": "poster, graffiti, scribble, yellow red, torn paper, portrait, bold, high contrast, solo",
       "bestFor": "Posters and bold social posts",
       "type": "Graffiti",
       "output": "Image",
-      "tags": "poster, graffiti, scribble, yellow red, torn paper, portrait, bold, high contrast, solo",
-      "images": [
-        {
-          "src": "/prompts/uploads/1000080184.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/1000080176.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/1000080172.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/1000080170.jpg",
-          "alt": ""
-        }
-      ],
+      "images": [],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
@@ -39,17 +22,331 @@
       "prompt": "Use the uploaded photo for facial identity only. Preserve the exact facial structure, identity, skin tone, hairstyle, expression and proportions. Do not change the person. Recompose the image onto a new 4:5 vertical canvas. Tightly crop the face and upper shoulders. Place the cutout onto a bold bright yellow background. Add torn poster-paper crack lines across the face (paper texture only). Fill the entire frame edge to edge with aggressive red hand-drawn marker scribbles: arrows, zig-zags, circles, strike-throughs, stars, lightning bolts, crowns and check marks. There must be no empty background. Add handwritten red marker-style text: top \"YOUR NAME\", left side \"YOUR TAGLINE\", right side \"YEAR\", bottom \"YOUR NAME\" on a torn yellow paper strip. Keep natural lighting on the face, high clarity, crisp cutout edges, subtle poster grain and high contrast. Final output must be 4:5 vertical."
     },
     {
-      "number": "0019",
-      "featured": true,
-      "date": "2026-11-03",
-      "title": "Teal Leather Noir",
-      "description": "Turns your photo into a moody cinematic portrait with teal and green lighting, a black leather jacket and a dark backdrop, for a stern, intense look.",
+      "number": "0003",
+      "featured": false,
+      "date": "2026-02-19",
+      "title": "Paparazzi Flash Portrait",
+      "description": "Turns your photo into a black-and-white editorial portrait: you stand calm and confident in the middle of a flash-lit crowd of photographers.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
+      "tags": "paparazzi, flash, black and white, crowd, portrait, cinematic, editorial, dramatic, solo",
+      "bestFor": "Editorial portraits",
+      "type": "Monochrome",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Using the uploaded photo strictly as the facial identity reference, preserve exact facial structure, bone structure, jawline, eye shape, nose shape, eyebrow thickness, facial proportions, skin tone, beard pattern, asymmetry and likeness. Do not beautify. Do not change age. Do not stylize the face. Maintain 100% identity accuracy. Create a dramatic black-and-white cinematic portrait of the same man standing calmly in the center of a chaotic paparazzi crowd. Subject centered and in sharp focus. Surrounding him are multiple photographers holding vintage and modern cameras, filling the frame from all sides, arms raised with cameras pointing toward him. Pose: standing still, composed and confident. Neutral expression. Slightly dominant presence. Wearing dark sunglasses. Minimal head tilt. Shoulders relaxed but powerful stance. Environment: tightly packed crowd, cameras overlapping in foreground and background, at least 3 to 4 layers of photographers. Some cameras partially block the frame edges. Lighting: high-contrast flash photography look, harsh direct flash bursts on the subject’s face, deep shadows in the background, strong highlights, occasional light bloom from the flash. Lens: 85mm portrait lens, shallow depth of field, subject razor sharp, foreground cameras slightly blurred. Color grade: monochrome black and white, strong contrast, rich blacks, subtle film grain, editorial fashion magazine look. Mood: fame, pressure, composed confidence in chaos. Aspect ratio: vertical 4:5. Avoid an AI-art look, cartoon style, over-smoothed skin and unrealistic symmetry. Ultra-realistic, high-detail, professional editorial photography."
+    },
+    {
+      "number": "0004",
+      "featured": false,
+      "date": "2026-02-20",
+      "title": "Manga Panel Portrait",
+      "description": "Turns your photo into a hyper-realistic manga-style portrait, set against black-and-white comic panels of action scenes.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "manga, comic panels, black and white, realistic, portrait, cinematic, action, illustration, solo",
+      "bestFor": "Illustrated portraits",
+      "type": "Manga",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Create an image in 4:5 ratio, with hyper-realistic aesthetics applied to a premium cartoon/cinematographic manga style, combining extreme realism with high-impact illustrated visual language. The face must be identical to that of the uploaded photo, maintaining absolute fidelity to the original identity: bone structure, skull shape, proportions, intense expression, eyebrows, eyes, nose, mouth, jaw, mustache, hair and hair volume. No aesthetic change, identity change, artificial smoothing or stylization that mischaracterizes the face. Male character reference pose. Stroke style inspired by high-level realistic cartoon, with well-defined volumes, deep shadows and clean finish. Costume: as in the uploaded photo, with realistic fabric texture, natural folds and precise lighting. Background composed of black and white comic panels, organized in multiple narrative frames, creating depth, visual context and a sense of an expanded universe. The panels should look like action scenes and graphic narrative, with varied perspective and dynamic composition. Professional cinematic lighting, with soft front main light and dramatic contrast, precise face enhancements, controlled shadows, subtle depth of field, extreme sharpness, visible microdetails, premium rendering finish. Maximum quality, high-budget editorial illustration appearance, full focus on the face, strong visual impact. No readable texts, no watermarks, no distortions, no artifacts."
+    },
+    {
+      "number": "0005",
+      "featured": false,
+      "date": "2026-02-21",
+      "title": "Newsprint Splash Portrait",
+      "description": "Turns your photo into a painterly portrait over old newspaper collage, with bold orange and blue ink splashes and tinted aviator sunglasses.",
+      "aspect": "3:4",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "newspaper, collage, ink splash, orange, blue, painterly, aviator sunglasses, portrait, artistic, solo",
+      "bestFor": "Artistic portraits",
+      "type": "Painterly",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Expressive and highly detailed portrait of a person (use the uploaded photo as the main facial reference, face identical to the original). Vertical framing in a 3:4 ratio, the subject looking slightly up with an expression of admiration, curiosity and enchantment. The subject wears thick orange aviator sunglasses with a double bridge in a vibrant orange color, with translucent colored lenses that diffuse the light gently and create chromatic reflections on the face. The face is rendered in a hybrid style: a realistic, high-fidelity base with overlapping black, thick, organic, dynamic sketch strokes, loose but intentional, emphasizing contours, shadows and emotions. Background composed of layers of old newspaper pages, with visible paper texture, subtle typography and organically integrated collage, without distracting from the subject. Energetic ink splashes in vibrant blue and warm orange scattered through the composition, creating movement, visual rhythm and contrast. Visual style combining photographic realism with abstract expressionism, fine-art editorial aesthetics, digital painting with painterly texture, visible brushstrokes, high contrast, soft but dramatic lighting, saturated colors, contemporary artistic atmosphere. Emotional feeling: innocence, hope, imagination, creative freedom, inspiration. Ultra high quality, sharp focus on the face, light depth of field, central composition, diffuse cinematic lighting, premium finish, contemporary art magazine cover look."
+    },
+    {
+      "number": "0006",
+      "featured": false,
+      "date": "2026-02-22",
+      "title": "Crown of Thorns Low Angle",
+      "description": "Turns your photo into a low-angle cinematic portrait, with a glowing golden crown held above your head by glass-like robotic arms, against a smoky red background.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "cinematic, low angle, crown, robotic arms, red smoke, gold chain, dramatic, album cover, solo",
+      "bestFor": "Album covers and cinematic portraits",
+      "type": "Cinematic",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded reference image as the primary facial identity source. Face must match exactly: 100% likeness, same facial bone structure, same beard density and shape, same skin texture, same expression seriousness, same eye shape and gaze. Identity lock. No alterations. Create an ultra-realistic cinematic portrait with a dramatic wide-angle lens look (24mm lens perspective). Low angle shot, camera positioned slightly below chest level, tilted slightly upward. Subtle wide-angle distortion for a powerful, dominant presence. Subject details: plain black crew-neck t-shirt. Thick heavy Cuban link gold chain (hyper-detailed, reflective, luxury texture). Small hoop earring in the left ear. Above the head: glowing golden crown of thorns floating. Sharp metallic spikes with realistic gold reflections. Bright star-like glints on several thorn tips. Subtle halo glow from the crown. Behind the subject: two futuristic transparent robotic arms (glass-like biomechanical style), positioned symmetrically upward, holding the crown above the head. Hyper-detailed translucent material. Visible internal mechanical structure. Subtle cool blue inner glow inside the robotic arms. Background: deep red smoky atmosphere, volumetric lighting, dramatic red-to-dark gradient, floating mist, cinematic contrast. Lighting: split cinematic lighting (warm orange key from one side, cool blue rim from the opposite side), strong shadows, HDR dynamic range, dramatic facial sculpting, soft halo backlight. Camera: 24mm wide-angle lens, low angle hero shot, portrait framing, sharp focus on the face, hyper-detailed skin texture, 8K resolution, album cover quality, professional color grading. Expression: serious, calm, powerful, dominant stare into the camera. Do not change the outfit. Do not add accessories. Maintain centered composition. Ultra-realistic, hyper-detailed, cinematic poster, dramatic lighting, luxury album cover, photoreal."
+    },
+    {
+      "number": "0007",
+      "featured": false,
+      "date": "2026-02-22",
+      "title": "Golden Hour Chess Master",
+      "description": "Turns your photo into a golden-hour cinematic portrait: you lean toward the camera over a chessboard, holding a white king while pieces fly through the air.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "chess, golden hour, outdoor, cinematic, low angle, motion, blue shirt, portrait, dramatic, solo",
+      "bestFor": "Lifestyle and cinematic portraits",
+      "type": "Cinematic",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded reference photo as the only facial identity source. Face must match 100% exactly: identical bone structure, jawline, chin shape, cheek volume, nose bridge width and tip shape, lip thickness and curvature, eyebrow density and angle, eye shape and spacing, eyelid fold, iris size, skin tone, beard density and pattern, mustache shape, hairline, hairstyle volume and facial proportions. No beautification, no reshaping, no symmetry correction, no stylization. Absolute identity lock. Recreate the scene: ultra-realistic cinematic portrait of a confident man playing chess outdoors during golden hour. Camera angle: dramatic low-angle shot from the chessboard perspective. Lens: wide-angle 24mm look with slight perspective distortion. Foreground: a large hand holding a white chess king piece, placed close to the camera and dominating the frame. Chessboard visible at the bottom with black and white pieces in shallow depth of field. Some chess pieces slightly airborne in motion blur around the scene to create dynamic energy. Outfit: light blue casual shirt with an open collar. Expression: serious, focused, dominant. Body posture: leaning slightly forward toward the chessboard. Lighting: warm golden sunlight from the side, cinematic contrast, natural outdoor sky with soft clouds. Color grading: warm tones, high contrast, subtle teal in the shadows, sharp details, photorealistic skin texture. Depth of field: shallow, with the background softly blurred. Aspect ratio: vertical portrait, 4:5 or 2:3. Ultra-detailed, hyper-realistic, DSLR quality, 8K resolution, cinematic realism."
+    },
+    {
+      "number": "0008",
+      "featured": false,
+      "date": "2026-02-25",
+      "title": "24K Gold Warrior Statue",
+      "description": "Turns the subject into a full-length 24K gold statue of an ancient warrior king on a pedestal, with engraved armour, a flowing cape and a curved sword.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "gold, statue, warrior, ancient, armour, sculpture, luxury, cinematic, studio, solo",
+      "bestFor": "Luxury and statue-style posters",
+      "type": "Sculpture",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Full-length ultra-realistic 24K solid gold statue of a powerful ancient warrior king standing confidently on a solid rectangular pedestal base, entire figure fully sculpted in polished gold including face, beard and hair, with no natural skin tone, no white or silver strands and no natural hair color. Head slightly larger and perfectly proportioned to the body for heroic balance and regal dominance. Sharp masculine facial structure with a strong defined jawline, trimmed beard sculpted in pure metallic gold with ultra-fine engraved strand detailing, slightly wavy styled hair carved in deep layered gold realism. Intense calm expression with dominant royal presence. Body perfectly proportioned with heroic yet natural anatomy, broad shoulders, muscular but realistic build, grounded symmetrical stance, one hand resting naturally near the sword hilt and the other relaxed by the side. Outfit fully sculpted in gold: intricately embossed chest armour with an engraved deity motif, layered dhoti-style lower garment with rich ornamental engraved borders, detailed royal waist belt with a sculpted centrepiece, engraved arm guards and bracers, ornate warrior boots, flowing royal cape draped behind with heavy realistic gold folds, and a traditional curved sword with a detailed engraved sheath at the waist. Material in solid polished 24K gold with realistic metallic reflections, visible micro-scratches, subtle darker patina inside engravings and creases, deeper shadow buildup in folds and carvings, heavy premium gold density, no plastic look and no flat shading. Cinematic studio lighting: warm golden key light from front-top, strong rim light outlining the silhouette, soft controlled fill preserving facial definition, high contrast with luxurious dramatic tone. Camera: 85mm lens look with a slight low-angle perspective for dominance and shallow depth of field. Ultra-detailed 3D render, hyper-realistic editorial luxury poster style, 4K sharpness. Dark warm bronze-to-deep brown textured gradient backdrop, softly blurred with a subtle vignette, no extra objects. Negative prompt: cartoon gold, plastic texture, dull metal, washed-out gold, fantasy armour, helmet, crown, distorted anatomy, extra limbs, low detail, blur, AI artifacts, soft focus, overexposed highlights, flat lighting, cropped body, cut edges, white beard, grey hair, silver strands, natural skin tone."
+    },
+    {
+      "number": "0009",
+      "featured": false,
+      "date": "2026-02-26",
+      "title": "Dreamy Hilltop Guitar",
+      "description": "Turns your photo into a dreamy fantasy portrait: you sit on a mossy hill in a fuzzy blue sweater, beside an acoustic guitar, under a pink sky full of glowing stars.",
+      "aspect": "3:4",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "dreamy, fantasy, hilltop, moss, guitar, pink sky, stars, sweater, soft light, portrait, solo",
+      "bestFor": "Dreamy and fantasy portraits",
+      "type": "Fantasy",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Young man using the uploaded reference image as the primary and absolute facial identity source. Face must remain 100% identical to the reference: exact bone structure, jawline, chin shape, cheek volume, nose bridge width and tip shape, lip thickness and curvature, eyebrow density and angle, eye shape and spacing, eyelid fold, iris size, hairline, forehead height and skin texture. No beautification, no stylization, no reshaping, no symmetry correction. Preserve natural proportions and micro-details. Expression: soft dreamy curiosity, looking slightly up and to the left, relaxed lips, subtle wonder in the eyes. Dark natural hair, exact same style and density as the reference. Wearing a light blue fuzzy textured sweater (soft fibres clearly visible) and grey subtle sparkling pants with fine reflective threads. Seated on a vibrant mossy hill with rich green moss texture, detailed depth, small orange and white flowers scattered naturally, lush layered foliage behind. An acoustic guitar rests casually beside him, slightly moss-covered around the base for a fantasy feel. Body leaning gently to the right. Behind him: a tall angled dark minimalist frame structure (matte black, geometric, artistic installation style). Background: soft pink-purple gradient sky filled with small glowing star particles, dreamy atmospheric haze, gentle depth blur, whimsical fantasy tone. Cinematic soft lighting, diffused highlights, mild glow around the subject edges, shallow depth of field, ultra-detailed textures, realistic skin, photoreal face, fantasy environment. Vertical 3:4 ratio. Negative prompt: no face alteration, no AI face blending, no face enhancement, no smoothing, no extra sharp jawline, no change in nose shape, no lip reshaping, no eyebrow redesign, no eye enlargement, no stylised anime features, no symmetry correction, no unrealistic glow on the face, no beard alteration, no facial hair changes."
+    },
+    {
+      "number": "0010",
+      "featured": false,
+      "date": "2026-02-28",
+      "title": "Explosion Hero Poster",
+      "description": "Turns your photo into an action movie poster: you stand in a black suit and aviator sunglasses as a fireball erupts behind you, with debris flying and a teal and orange sky.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "action, explosion, fireball, suit, aviator sunglasses, teal orange, movie poster, cinematic, dramatic, solo",
+      "bestFor": "Action and movie-style posters",
+      "type": "Action",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use my uploaded reference photo as the only facial identity source. Face must match 100% exactly: identical bone structure, jawline, chin shape, cheek volume, nose bridge width and tip shape, lip thickness and curvature, eyebrow density and angle, eye shape and spacing, eyelid fold, iris size, skin tone, beard density and pattern, moustache shape, hairline, hairstyle volume and facial proportions. No beautification. No reshaping. No symmetry correction. No face alteration. Identity lock on. Scene: ultra-cinematic low-angle shot of a powerful man in a black tailored suit and patterned tie, wearing dark aviator sunglasses, standing with arms slightly extended outward as a massive explosion erupts behind him. Fireball expanding dramatically with detailed smoke clouds, debris particles in the air, intense golden-orange backlight from the blast creating a strong rim light around the body. Camera angle tilted slightly (dynamic Dutch tilt), perspective from near ground level looking up, heroic framing. Dramatic sky with textured clouds, warm highlights from the explosion contrasting with cool teal-blue sky tones. Wind subtly lifting the suit jacket from the blast pressure. Realistic dust and debris flying around. High dynamic range lighting, sharp cinematic focus on the subject, detailed suit fabric texture, natural skin texture. Mood: confident, fearless, unstoppable. Style: Hollywood action movie poster, ultra-realistic, 8K, high detail, IMAX cinematic lighting, shallow depth of field, volumetric smoke, high contrast, teal and orange colour grading."
+    },
+    {
+      "number": "0011",
+      "featured": false,
+      "date": "2026-03-01",
+      "title": "Tokyo Rooftop Giant",
+      "description": "Turns your photo into a surreal fashion editorial: you lie back on a tiled rooftop in a bright yellow fur jacket, as a giant over a miniature Tokyo skyline.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "tokyo, rooftop, fashion, editorial, yellow fur, surreal, city, bird eye, jeans, solo",
+      "bestFor": "Fashion and editorial portraits",
+      "type": "Editorial",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the attached reference image as the primary facial structure reference. Maintain identical facial proportions and natural structure: same jawline shape and width, same chin structure and projection, same cheekbone volume and placement, same nose bridge width, tip shape and nostril proportion, same lip thickness and natural curvature, same eye shape, spacing, eyelid fold and iris size, same eyebrow density, angle and spacing, same beard density, beard line and moustache shape, same natural skin tone and texture, same hairline and overall hair volume. Do not beautify, reshape facial features, symmetrise, sharpen or slim the face, change eye size, or alter expression anatomy. Preserve subtle asymmetry and realistic skin texture. Scene: surreal high-fashion editorial over central Tokyo. High, slightly tilted bird’s-eye perspective. The city appears miniature like a diorama and the subject appears giant in scale. Wardrobe: voluminous short bright yellow fur jacket, light-wash voluminous jeans, rugged bulky brown Chelsea boots. Pose: half-lying on the edge of a traditional tiled roof, one leg extended diagonally toward the bottom-left of the frame, the other bent at the knee, arms braced behind on the roofline supporting the body, head thrown slightly back, chin angled upward, eyes closed or half-closed. Expression: calm, blissful, confident, detached. Environment: dense Tokyo cityscape below, mid-rise buildings, narrow streets, tiny cars and pedestrians, a red communication tower on the left horizon, a tall needle-like skyscraper on the right, soft blue sky with scattered cotton-like clouds. Camera: wide-angle 24 to 28mm lens, vertical composition, strong leading lines from the streets converging near the lower centre, slight perspective stretch on the extended leg, clear legible horizon. Lighting: bright diffused daylight, soft directional sun, clean highlights on the fur texture, subtle shadows along the ribs and denim folds, city slightly muted in contrast, fashion magazine finish. Ultra-realistic, high-resolution, maximum detail, editorial photography. No artificial skin smoothing. Natural pores and texture visible."
+    },
+    {
+      "number": "0012",
+      "featured": false,
+      "date": "2026-03-04",
+      "title": "Green Glow Headphone Campaign",
+      "description": "Turns your photo into a green-lit music campaign poster: you sit centred on a glowing circle with over-ear headphones, surrounded by floating notes and a blurred music-app screen.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "music, headphones, green, neon, glow, campaign, streetwear, bokeh, notes, solo",
+      "bestFor": "Music and tech campaign posters",
+      "type": "Campaign",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Vertical full-body portrait in a tech-music campaign style with a strong green music-app aesthetic in green tones. Composition centred and symmetrical. Mature male model with strong jawline, thick dark hair styled back, full groomed beard, intense gaze, medium skin tone, natural facial texture, subtle rugged features. The model is seated perfectly centred on a large glowing green circular light sculpture with a black music-app style icon in the centre. The circle emits soft green light illuminating the lower body and floor. Pose: legs apart, feet planted firmly on the ground, knees bent. Hands relaxed between the legs (one centred, the other slightly lateral). Upright posture, calm and confident expression, direct eye contact with the camera. Wardrobe: oversized mint-green t-shirt, olive/khaki green trousers, white mid/high-top sneakers with laces. Clean urban aesthetic. Accessories: large dark over-ear headphones perfectly placed on the head; thin subtle red bracelet on one wrist. Environment: dark studio with neon-green atmosphere and depth. In the background, a blurred large music-app interface screen occupying the upper area, with a faint logo-style wordmark at the top and a vertical list of blurred tracks below. Heavy depth of field, strong bokeh effect. Floating green musical notes, symbols and particles around the scene. Soft haze and fog diffusing the light. Lighting: dramatic green lighting, overhead spotlight, green floor reflection, medium contrast, vignette edges. Background heavily blurred to emphasise the subject and glowing circle. Hyper-realistic, cinematic, professional advertising photography, 4:5 vertical ratio."
+    },
+    {
+      "number": "0014",
+      "featured": false,
+      "date": "2026-10-10",
+      "title": "Open Road Monochrome Ride",
+      "description": "Turns your photo into a black-and-white editorial ride: you sit on a classic motorcycle on an open road, in a white linen shirt and sunglasses, with the background blurred in motion.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "motorcycle, black and white, open road, linen shirt, sunglasses, editorial, motion blur, cinematic, solo",
+      "bestFor": "Lifestyle and editorial portraits",
+      "type": "Monochrome",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Create an ultra-realistic cinematic black-and-white photograph of the SAME PERSON from the uploaded reference image. Preserve exact facial features, skin tone, hairstyle, beard and identity with high accuracy. The person is riding a classic motorcycle on an open road. Composition and camera: side angle (3/4 profile view), medium shot framing (waist-up including the bike handle), slightly low angle to create a powerful, heroic presence, shallow depth of field (sharp focus on the subject, blurred background). Pose and expression: relaxed and confident riding posture, natural grip on the handlebar, head slightly tilted, subtle confident smile. Outfit: white linen shirt (slightly unbuttoned, natural folds, wind flow), light blue denim jeans, white sneakers, minimal wristwatch. Accessories: black rectangular sunglasses (matte finish). Lighting and style: soft natural daylight, cinematic contrast with smooth shadows, black and white editorial photography style, high dynamic range. Environment: open road with trees or subtle countryside, motion blur in the background to show movement, light wind effect on the hair and shirt. Details: hyper-realistic skin texture, natural beard detail, hair slightly flowing due to motion, no distortion of facial identity. Mood: calm, masculine, stylish, effortless confidence. Quality: ultra-realistic 4K resolution, professional editorial photography, shot on a high-end DSLR (85mm lens look)."
+    },
+    {
+      "number": "0015",
+      "featured": false,
+      "date": "2026-10-27",
+      "title": "Impasto Oil Portrait",
+      "description": "Turns your photo into a museum-style impasto oil painting, with thick expressive brushstrokes, warm ochre tones and dramatic studio light on the face.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "oil painting, impasto, brushstrokes, classical, warm tones, museum, portrait, textured, solo",
+      "bestFor": "Fine-art portraits",
+      "type": "Oil Painting",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded photo as the identity reference. Preserve the exact facial structure, skin tone, eyes, eyebrow shape, jawline, beard style and hairstyle so the person clearly resembles the original subject. Create a highly textured impasto oil painting portrait. The subject is centred, facing forward with an intense and confident gaze. The portrait should look like a traditional oil painting with thick, expressive brushstrokes and rich paint texture. Style: classical impasto oil painting, museum-quality portrait. Skin tone: warm and radiant with strong highlights and natural shadows. Lighting: dramatic studio lighting from the front, creating depth and contrast on the face. Background: thick expressive brushstrokes in warm muted tones such as beige, ochre and soft earth tones, with visible palette-knife texture. Colour palette: rich warm tones, deep reds, browns and amber shades. Composition: head-and-shoulders portrait, centred, cinematic framing. Details: ultra-detailed paint texture, visible brushwork, realistic facial features preserved from the reference photo. Resolution: ultra high resolution, 4K, sharp focus."
+    },
+    {
+      "number": "0016",
+      "featured": false,
+      "date": "2026-10-28",
+      "title": "Fiery Red Cinematic Portrait",
+      "description": "Turns your photo into a dramatic low-angle editorial portrait against a fiery red and orange background, with strong key light, rim light and an intense, confident expression.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "red, orange, low angle, dramatic lighting, cinematic, editorial, portrait, solo",
+      "bestFor": "Dramatic editorial portraits",
+      "type": "Cinematic",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded photo as the identity reference. Preserve the exact facial structure, skin tone, eyes, eyebrow shape, jawline, beard style, and hairstyle so the person clearly resembles the original subject.\n\nCreate an ultra-realistic cinematic editorial portrait of the same person with a powerful and dominant presence. Capture a dramatic low-angle medium close-up.\n\nBackground: vibrant red to deep orange gradient with intense cinematic color blending.\n\nLighting: dramatic high-contrast studio lighting with a strong directional key light from one side, casting deep shadows across the face and jawline. Subtle rim lighting outlines the hair and shoulders to separate the subject from the background.\n\nExpression: serious, intense, confident expression, eyes looking slightly upward above the camera, conveying authority and strength.\n\nSkin texture: hyper-detailed and photorealistic with visible pores and natural imperfections.\n\nAtmosphere: moody cinematic color grading dominated by fiery reds and deep warm tones.\n\nCamera: professional full-frame camera, 85mm lens, shallow depth of field, razor-sharp focus on the face with smooth background blur.\n\nStyle: luxury editorial portrait, dramatic composition, high dynamic range, ultra-HD, 8K quality, professional studio photography, bold contrast, visually striking, social-media-ready vertical composition."
+    },
+    {
+      "number": "0017",
+      "featured": false,
+      "date": "2026-10-30",
+      "title": "Red Sunglasses Street Sketch Portrait",
+      "description": "Turns your photo into a gritty, hand-sketched street-art portrait on sepia paper, with red round sunglasses, an orange-red jacket and chaotic pencil and graffiti lines.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "mixed media, graffiti, pencil sketch, red sunglasses, orange jacket, sepia paper, street art, solo",
+      "bestFor": "Street-art and sketchbook portraits",
+      "type": "Mixed Media",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "CREATE A BOLD, EXPRESSIVE MIXED-MEDIA PORTRAIT USING THE FACE FROM MY UPLOADED PHOTO AS THE BASE.\nThe portrait should be a close-up headshot, featuring a front-facing pose with a slightly upward chin tilt to convey confidence, attitude, and artistic intensity.\nThe overall aesthetic must reflect a gritty, hand-sketched, graffiti-meets-urban-journal style, blending chaotic pencil sketch lines, vector-inspired technical scribbles, and bold brush strokes.\nThe portrait should include the following stylistic elements:\n\n* Red translucent oversized round sunglasses, with intense reflections and abstract shading.\n* Orange-red jacket or clothing elements to provide strong contrast with the dark tonal base.\n* A background made of beige/sepia paper-like texture, overlaid with architectural and geometric grid lines, red circles, intersecting sketch lines, technical diagrams, and abstract scribbles.\n\nUse high-contrast lighting, emphasizing shadows around the cheekbones, jawline, and neck, making the facial structure dramatic and dominant.\nApply a hand-drawn, raw, and gritty shading style with inked outlines and deep black shadows, almost like charcoal or graphite.\nInclude scribbles and abstract line patterns extending from the hair and edges of the face to blend into the background, giving the portrait a raw, kinetic energy.\nAdd smudges, noise, and digital grain to give the artwork a tactile, physical feel—like a scanned-in piece of street art or sketchbook collage.\nThe mood of the portrait should reflect urban energy, creative defiance, and a sense of artistic rebellion.\nThe face must match the one in the uploaded photo exactly, preserving skin tone, facial features, and personal identity, while being stylized with the described techniques. Maintain the natural hair texture and integrate it into the chaotic linework.\nUse a neutral expression with confidence—no smile—just calm strength and a sense of stylish boldness.\nThe composition should be centered, chest-level up (shoulders slightly visible), with the head dominating the frame.\nThe final piece should feel like a modern street-art poster meets a fine-art sketchbook portrait. Also use prompt and pencil sketch effects."
+    },
+    {
+      "number": "0018",
+      "featured": false,
+      "date": "2026-10-31",
+      "title": "Laughing Caricature Profile",
+      "description": "Turns your photo into a bold, over-the-top caricature with thick black outlines, a wide laughing expression and a clean white background, ready for profile pictures or branding.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "caricature, cartoon, vector, black outline, white background, laughing, expressive, profile picture, solo",
+      "bestFor": "Profile pictures and branding",
+      "type": "Caricature",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Create an exaggerated, extremely funny caricature in a professional illustrator style based on my attached portrait. The artwork must strongly match my real facial features and identity — maintain accurate face structure, proportions, skin tone, nose shape, eye spacing, jawline, beard pattern, and overall likeness while still exaggerating expressions in a humorous way. The facial expression should be dramatically overdone, with very large expressive eyes and extreme facial emotion (for example: shocked, laughing hysterically, or confused). Keep my hairstyle, glasses, tattoos, and hoodie clearly recognizable, but humorously amplified and stylized. Use bold, thick black outlines in a clean cartoon / caricature style. The illustration should be sharp, high-resolution, polished, and look like it was created by a professional illustrator. Use a pure white background with strong contrast so the image feels modern, bold, and instantly usable for profile pictures or branding. Style direction: – Clean vector illustration – Strong black linework – High detail in facial likeness – Over-the-top expression, but identity preserved – Crisp shading, modern digital finish"
+    },
+    {
+      "number": "0019",
+      "featured": true,
+      "title": "Teal Leather Noir",
+      "description": "A cinematic black-and-white portrait. Copy the prompt, upload your own photo, and generate your version.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": [],
       "bestFor": "Solo",
       "type": "Cinematic portrait",
-      "output": "Image",
-      "tags": "",
+      "upload": "One clear selfie, face visible",
       "images": [
         {
           "src": "/prompts/0022/01.jpg",
@@ -74,8 +371,7 @@
         "Paste the prompt and generate.",
         "If the face looks off, regenerate rather than editing the prompt."
       ],
-      "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks.",
-      "upload": "One clear selfie, face visible"
+      "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks."
     }
   ]
 }
