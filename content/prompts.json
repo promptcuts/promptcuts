@@ -146,6 +146,18 @@
         {
           "src": "/prompts/uploads/Surya.png",
           "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/SImbu.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/PR.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/Vikram.png",
+          "alt": ""
         }
       ],
       "steps": [
