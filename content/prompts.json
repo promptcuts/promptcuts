@@ -8,11 +8,28 @@
       "description": "Turns your photo into a bold yellow and red scribble poster, with torn paper lines across the face and handwritten red text of your choice.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "tags": "poster, graffiti, scribble, yellow red, torn paper, portrait, bold, high contrast, solo",
       "bestFor": "Posters and bold social posts",
       "type": "Graffiti",
       "output": "Image",
-      "images": [],
+      "tags": "poster, graffiti, scribble, yellow red, torn paper, portrait, bold, high contrast, solo",
+      "images": [
+        {
+          "src": "/prompts/uploads/1000080184.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080176.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080172.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/1000080170.jpg",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
@@ -24,14 +41,15 @@
     {
       "number": "0019",
       "featured": true,
+      "date": "2026-11-03",
       "title": "Teal Leather Noir",
-      "description": "A cinematic black-and-white portrait. Copy the prompt, upload your own photo, and generate your version.",
+      "description": "Turns your photo into a moody cinematic portrait with teal and green lighting, a black leather jacket and a dark backdrop, for a stern, intense look.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "tags": [],
       "bestFor": "Solo",
       "type": "Cinematic portrait",
-      "upload": "One clear selfie, face visible",
+      "output": "Image",
+      "tags": "",
       "images": [
         {
           "src": "/prompts/0022/01.jpg",
@@ -56,7 +74,8 @@
         "Paste the prompt and generate.",
         "If the face looks off, regenerate rather than editing the prompt."
       ],
-      "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks."
+      "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks.",
+      "upload": "One clear selfie, face visible"
     }
   ]
 }
