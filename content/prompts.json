@@ -462,7 +462,28 @@
       "type": "Monochrome",
       "output": "Image",
       "tags": "motorcycle, black and white, open road, linen shirt, sunglasses, editorial, motion blur, cinematic, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/13/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/13/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/13/Surya.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/13/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/13/Dhanush.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
