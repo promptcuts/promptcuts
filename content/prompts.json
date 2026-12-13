@@ -504,7 +504,28 @@
       "type": "Oil Painting",
       "output": "Image",
       "tags": "oil painting, impasto, brushstrokes, classical, warm tones, museum, portrait, textured, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/15/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/15/Surya.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/15/Simbhu.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/15/Rajini.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/15/Kamal.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
