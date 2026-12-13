@@ -390,7 +390,24 @@
       "type": "Editorial",
       "output": "Image",
       "tags": "tokyo, rooftop, fashion, editorial, yellow fur, surreal, city, bird eye, jeans, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/11/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/11/Dhanush.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/11/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/11/Rajni.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
