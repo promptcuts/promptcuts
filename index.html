@@ -384,9 +384,22 @@
     $("featSub").textContent = p.description || "";
     $("featActions").innerHTML = `<a class="btn primary" href="/${esc(p.number)}">Open prompt →</a><a class="btn" href="/gallery">All prompts</a>`;
     $("featMedia").innerHTML = `<a class="media-link" href="/${esc(p.number)}" aria-label="Open prompt ${esc(p.number)}">${coverOrPh(p)}</a>`;
+    paintGrid(p);
+  }
+
+  // Random sample of 12 other prompts, reshuffled every time the hero rotates
+  function pickRandom(list, n) {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a.slice(0, n);
+  }
+  function paintGrid(p) {
     const grid = $("homeGrid");
     grid.innerHTML = "";
-    DATA.filter(x => x !== p).forEach(x => grid.appendChild(tile(x)));
+    pickRandom(DATA.filter(x => x !== p), 12).forEach(x => grid.appendChild(tile(x)));
   }
 
   function renderHome() {
