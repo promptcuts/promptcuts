@@ -180,7 +180,28 @@
       "type": "Cinematic",
       "output": "Image",
       "tags": "cinematic, low angle, crown, robotic arms, red smoke, gold chain, dramatic, album cover, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/Dhanush-1.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/6/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/6/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/6/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/Simbu-1.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
