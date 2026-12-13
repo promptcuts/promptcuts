@@ -348,7 +348,28 @@
       "type": "Action",
       "output": "Image",
       "tags": "action, explosion, fireball, suit, aviator sunglasses, teal orange, movie poster, cinematic, dramatic, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/10/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/10/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/10/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/10/Dhanush.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/10/Simbu.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
