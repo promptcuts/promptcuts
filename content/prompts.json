@@ -264,7 +264,32 @@
       "type": "Sculpture",
       "output": "Image",
       "tags": "gold, statue, warrior, ancient, armour, sculpture, luxury, cinematic, studio, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/8/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/8/DQ.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/8/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/8/Yash.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/8/Rajini.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/8/Vikram.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
