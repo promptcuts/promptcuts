@@ -428,7 +428,20 @@
       "type": "Campaign",
       "output": "Image",
       "tags": "music, headphones, green, neon, glow, campaign, streetwear, bokeh, notes, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_43_49 AM.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_44_26 AM.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_44_32 AM.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
