@@ -310,7 +310,24 @@
       "type": "Fantasy",
       "output": "Image",
       "tags": "dreamy, fantasy, hilltop, moss, guitar, pink sky, stars, sweater, soft light, portrait, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/9/Suriya.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/9/Dhanush.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/9/VIjay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/9/PR.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
