@@ -584,7 +584,28 @@
       "type": "Mixed Media",
       "output": "Image",
       "tags": "mixed media, graffiti, pencil sketch, red sunglasses, orange jacket, sepia paper, street art, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/17/Rajini.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/17/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/17/Simbhu.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/17/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/17/Ajith.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
