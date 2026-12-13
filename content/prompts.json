@@ -626,7 +626,32 @@
       "type": "Caricature",
       "output": "Image",
       "tags": "caricature, cartoon, vector, black outline, white background, laughing, expressive, profile picture, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/18/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/18/Suriya.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/18/PR.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/18/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/18/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/18/Dhanush.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
