@@ -546,7 +546,24 @@
       "type": "Cinematic",
       "output": "Image",
       "tags": "red, orange, low angle, dramatic lighting, cinematic, editorial, portrait, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/16/Surya.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/16/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/16/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/16/Rajini.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
