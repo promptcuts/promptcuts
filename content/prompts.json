@@ -222,7 +222,28 @@
       "type": "Cinematic",
       "output": "Image",
       "tags": "chess, golden hour, outdoor, cinematic, low angle, motion, blue shirt, portrait, dramatic, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/Goofy.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/7/Kamal.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/7/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/7/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/7/Rajni.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
