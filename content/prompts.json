@@ -39,6 +39,27 @@
       "prompt": "Use the uploaded photo for facial identity only. Preserve the exact facial structure, identity, skin tone, hairstyle, expression and proportions. Do not change the person. Recompose the image onto a new 4:5 vertical canvas. Tightly crop the face and upper shoulders. Place the cutout onto a bold bright yellow background. Add torn poster-paper crack lines across the face (paper texture only). Fill the entire frame edge to edge with aggressive red hand-drawn marker scribbles: arrows, zig-zags, circles, strike-throughs, stars, lightning bolts, crowns and check marks. There must be no empty background. Add handwritten red marker-style text: top \"YOUR NAME\", left side \"YOUR TAGLINE\", right side \"YEAR\", bottom \"YOUR NAME\" on a torn yellow paper strip. Keep natural lighting on the face, high clarity, crisp cutout edges, subtle poster grain and high contrast. Final output must be 4:5 vertical."
     },
     {
+      "number": "0002",
+      "featured": false,
+      "date": "2026-02-18",
+      "title": "3D Spade Breakthrough",
+      "description": "Turns your photo into a hyper-realistic 3D scene where you burst out of a giant King of Spades card, with cracked stone, flying debris and dramatic studio lighting.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "3d, playing card, king of spades, breakthrough, cinematic, dramatic lighting, debris, solo",
+      "bestFor": "Dramatic 3D portraits",
+      "type": "3D Art",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded reference photo strictly as the facial identity source. Preserve EXACT facial structure, bone structure, jawline, cheekbones, nose shape, lip shape, eye shape, eyebrow thickness, hairline, skin tone, beard pattern, facial proportions, asymmetry, and overall likeness. Do NOT beautify. Do NOT modify age. Do NOT stylize the face. Do NOT change ethnicity. Do NOT alter facial expression beyond natural intensity. Maintain 100% identity accuracy. --- Create a hyper-realistic 3D cinematic artwork of this person bursting out of a giant King of Spades playing card. The playing card should appear thick and textured like stone or concrete, floating in a dark studio environment. The subject is emerging through the center of the card as if breaking through a solid wall. Cracks spreading across the surface. Stone fragments and debris flying outward mid-air. Small particles suspended in motion. Pose: Upper torso out of the card. One arm punching forward toward the camera. Other arm slightly bent. Body angled slightly 3/4 toward camera. Confident, powerful, king-like presence. Intense natural expression (no forced smile). Outfit: Royal-inspired embroidered clothing. Deep red and gold accents. Textured fabric. Regal but realistic. No logos. No modern branding. Card design: Classic King of Spades artwork visible behind broken sections. Traditional red, black, and gold detailing. Lighting: Dramatic cinematic lighting. Strong key light from front. Subtle rim light on shoulders and hair. High contrast with deep shadows. Realistic shadow direction. Environment: Dark neutral studio background. Soft volumetric haze. Floating debris with motion blur. Camera: 85mm lens. Shallow depth of field. Ultra sharp facial details. Hyper-real skin texture. Professional CGI realism. Style: Ultra realistic. High-detail textures. Epic cinematic 3D composition. 8K detail. Professional film-grade rendering."
+    },
+    {
       "number": "0003",
       "featured": false,
       "date": "2026-02-19",
@@ -430,19 +451,15 @@
       "tags": "music, headphones, green, neon, glow, campaign, streetwear, bokeh, notes, solo",
       "images": [
         {
-          "src": "/prompts/uploads/12/1000010194.png",
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_43_49 AM.png",
           "alt": ""
         },
         {
-          "src": "/prompts/uploads/12/1000010200.png",
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_44_26 AM.png",
           "alt": ""
         },
         {
-          "src": "/prompts/uploads/12/1000010201.png",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/12/1000010202.png",
+          "src": "/prompts/uploads/12/ChatGPT Image Feb 22, 2026, 11_44_32 AM.png",
           "alt": ""
         }
       ],
@@ -453,6 +470,27 @@
         "If the face looks off, regenerate rather than editing the prompt."
       ],
       "prompt": "Vertical full-body portrait in a tech-music campaign style with strong Spotify aesthetic in green tones. Composition centered and symmetrical. Mature male model with strong jawline, thick dark hair styled back, full groomed beard, intense gaze, medium skin tone, natural facial texture, subtle rugged features. The model is seated perfectly centered on a large glowing green circular light sculpture with a black Spotify-style icon in the center. The circle emits soft green light illuminating the lower body and floor. Pose: legs apart, feet planted firmly on the ground, knees bent. Hands relaxed between the legs (one centered, the other slightly lateral). Upright posture, calm and confident expression, direct eye contact with the camera. Wardrobe: oversized mint-green t-shirt, olive/khaki green trousers, white mid/high-top sneakers with laces. Clean urban aesthetic. Accessories: large dark over-ear headphones perfectly placed on the head; thin subtle red bracelet on one wrist. Environment: dark studio with neon-green atmosphere and depth. In the background, a blurred large Spotify interface screen occupying the upper area, with “Spotify” text faintly visible at the top and a vertical list of blurred tracks below. Heavy depth of field, strong bokeh effect. Floating green musical notes, symbols, particles around the scene. Soft haze/fog diffusing light. Lighting: dramatic green lighting, overhead spotlight, green floor reflection, medium contrast, vignette edges. Background heavily blurred to emphasize the subject and glowing circle. Hyper-realistic, cinematic, professional advertising photography, 4:5 vertical ratio."
+    },
+    {
+      "number": "0013",
+      "featured": false,
+      "date": "2026-03-05",
+      "title": "Moonlit Halo Editorial",
+      "description": "Turns your photo into a dreamy fashion editorial: you stand among red-orange flowers in a long coat, lit from behind by a glowing sun-like halo, with soft film grain.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "tags": "halo, sun, flowers, dreamy, editorial, fashion, cinematic, film grain, solo",
+      "bestFor": "Dreamy fashion editorials",
+      "type": "Editorial",
+      "output": "Image",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use the uploaded person's photo as the single and exclusive facial identity reference. Preserve the EXACT facial structure, skull shape, jawline, cheekbones, eye spacing, nose shape, lip shape, skin tone, hairline, and natural asymmetries. Do not beautify, stylize, enhance, or alter facial proportions. Do not change ethnicity, facial geometry, or expression anatomy. Maintain realistic skin texture and micro-details. The face must remain unmistakably the same person. Create a cinematic fashion-editorial portrait with a surreal, poetic atmosphere. Canvas: Vertical 4:5 aspect ratio. Full-body to mid-calf framing. Subject centered in composition. Pose: Standing still among low foliage. Body facing forward with a slight 3/4 turn. Head tilted upward toward the light. Neck extended naturally. Expression calm, dreamy, introspective. Eyes softly lifted. No smile. Styling: Light neutral layered outfit. Flowing coat or long jacket over a soft shirt. Matte fabrics. Minimal structure. No logos. No accessories. Environment / Background: Dark muted gray backdrop (#3E3F41). Dominated by a large glowing circular sun-like disc directly behind the subject. Warm peach to soft orange gradient (#FFB38A to #FF8C6A). Subtle halo glow. Foreground filled with delicate red-orange flowers and stems (#C93A2F to #E24A3B), softly blurred. Lighting: Strong warm backlight from circular sun (4200K–4600K). Creates silhouette with gentle rim light on face, hair, shoulders, and coat edges. Minimal ambient fill. Soft atmospheric haze. Glowing highlights and deep shadows. Optics / DOF: 50mm–85mm cinematic portrait lens. Shallow depth of field (f/2–f/2.8). Subject sharp. Foreground flowers and background softly diffused. Style & Finish: Fine film grain. Painterly color grading. Smooth tonal transitions. Melancholic and ethereal mood. Editorial, modern, high-detail cinematic composition. Ultra-realistic textures. Professional fashion photography style."
     },
     {
       "number": "0014",
