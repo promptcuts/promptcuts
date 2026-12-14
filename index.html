@@ -170,9 +170,10 @@
   .step-card p{margin:0;color:var(--muted);font-size:14px}
 
   .site-foot{margin-top:80px;padding:36px 0 28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-  .foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
-  .foot-logo{height:30px;width:auto;display:block}
-  .foot-brand p{margin:14px 0 0;max-width:38ch;line-height:1.6}
+  .foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+  .foot-big-logo{display:block;width:100%;max-width:1000px;height:auto;margin:0 0 36px}
+  .back-top{gap:10px;color:var(--ink);background:var(--accent);border-color:var(--accent);font-weight:700}
+  .back-top span{font-size:16px;line-height:1}
   .foot-links{display:flex;flex-wrap:wrap;gap:20px}
   .foot-links a{color:var(--text);text-decoration:none;font-weight:600;transition:color .2s}
   .foot-links a:hover{color:var(--accent)}
@@ -356,18 +357,17 @@
   </section>
 
   <footer class="site-foot">
+    <img class="foot-big-logo" src="/logo.png" alt="PromptCuts" width="600" height="201">
     <div class="foot-top">
-      <div class="foot-brand">
-        <img class="foot-logo" src="/logo.png" alt="PromptCuts" width="600" height="201">
-        <p>Free AI image prompts. Copy one, upload your photo to your AI image generator, and generate.</p>
-      </div>
       <nav class="foot-links" aria-label="Footer">
         <a href="/">Home</a>
         <a href="/gallery">Prompt gallery</a>
+        <a href="https://www.instagram.com/promptcuts/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT ↗</a>
       </nav>
+      <button class="btn back-top" id="backTop" type="button">Back to top <span aria-hidden="true">↑</span></button>
     </div>
-    <p class="foot-note">Upload only photos of yourself or people who have agreed to it.</p>
+    <p class="foot-note">Free AI image prompts. Upload only photos of yourself or people who have agreed to it.</p>
     <p class="foot-copy">© <span id="footYear"></span> PromptCuts. All rights reserved.</p>
   </footer>
 </div>
@@ -563,6 +563,7 @@
   moreRow.addEventListener("scroll", moreState, { passive: true });
   window.addEventListener("resize", moreState);
   $("footYear").textContent = new Date().getFullYear();
+  $("backTop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
   function route() {
     clearInterval(heroTimer);
