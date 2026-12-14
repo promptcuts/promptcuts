@@ -782,6 +782,44 @@
       ],
       "prompt": "Using the uploaded photograph as the identity reference, preserve this person's exact facial identity, facial structure, skin tone and distinctive features. Recreate a cinematic black-and-white editorial portrait: the subject wears a black leather jacket, stands in a dark urban street at night, with a moody monochrome palette and high contrast. Soft streetlight bokeh fills the background. Lighting is directional from one side with gentle fill, creating defined shadows on the face. Camera at subject eye level, 85mm lens, shallow depth of field, subject sharp and background softly blurred. Natural, realistic skin texture and facial detail. Composition is a vertical 4:5 portrait. High image quality, fine film-like grain, no text or watermarks.",
       "upload": "One clear selfie, face visible"
+    },
+    {
+      "number": "0020",
+      "featured": false,
+      "date": "2026-12-14",
+      "title": "Rain-Soaked Red Light Portrait",
+      "description": "Turns your photo into a moody night portrait: a rain-soaked cap and jacket, headphones, and red rim light across your face against a dark, rainy background.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "bestFor": "Solo",
+      "type": "Cinematic",
+      "output": "Image",
+      "tags": "rain, night, red rim light, moody, cinematic, headphones, portrait, solo",
+      "images": [
+        {
+          "src": "/prompts/uploads/20/Vijay.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/20/Ajith.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/20/Dhanush.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/20/Kamal.png",
+          "alt": ""
+        }
+      ],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Close-up frontal portrait framed from shoulders up. Subject facing camera with a serious, intense expression.  \n\nOutfit & accessories: black baseball cap, modern over-ear headphones, dark waterproof jacket.  \n\nEnvironment: rainy urban night scene with visible droplets on skin and clothing.  \n\nLighting: cinematic lighting with cool soft key light (~5000K) shaping facial features, and a vivid red backlight (~8400K) behind the head creating a dramatic rim effect around cap and headphones.  \n\nBackground: dark, slightly textured charcoal background fading into deep shadows, with rain streaks in motion.  \n\nDetails: ultra-detailed water reflections on fabric and skin, visible moisture texture, subtle film grain.  \n\nLens: 85mm full-frame, f/1.8, shallow depth of field, sharp focus on eyes and droplets, smooth bokeh background.  \n\nMood: bold, gritty, stylish urban energy, high contrast, editorial polish.  \n\nStyle: cinematic composition, modern, high-detail, ultra-realistic textures, professional fashion photography."
     }
   ]
 }
