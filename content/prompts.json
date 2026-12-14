@@ -512,7 +512,20 @@
       "type": "Editorial",
       "output": "Image",
       "tags": "halo, sun, flowers, dreamy, editorial, fashion, cinematic, film grain, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/14/1000010213.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/14/1000010214.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/14/1000010216.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
@@ -525,7 +538,7 @@
       "number": "0014",
       "featured": false,
       "date": "2026-10-10",
-      "title": "Open Road Monochrome Ride",
+      "title": "Monochrome Ride",
       "description": "Turns your photo into a black-and-white editorial ride: you sit on a classic motorcycle on an open road, in a white linen shirt and sunglasses, with the background blurred in motion.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
