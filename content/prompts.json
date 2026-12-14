@@ -46,11 +46,36 @@
       "description": "Turns your photo into a hyper-realistic 3D scene where you burst out of a giant King of Spades card, with cracked stone, flying debris and dramatic studio lighting.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "tags": "3d, playing card, king of spades, breakthrough, cinematic, dramatic lighting, debris, solo",
       "bestFor": "Dramatic 3D portraits",
       "type": "3D Art",
       "output": "Image",
-      "images": [],
+      "tags": "3d, playing card, king of spades, breakthrough, cinematic, dramatic lighting, debris, solo",
+      "images": [
+        {
+          "src": "/prompts/uploads/02/1000010222.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/02/1000010219.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/02/1000010221.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/02/1000010220.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/02/1000010218.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/02/1000010217.jpg",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
@@ -479,10 +504,10 @@
       "description": "Turns your photo into a dreamy fashion editorial: you stand among red-orange flowers in a long coat, lit from behind by a glowing sun-like halo, with soft film grain.",
       "aspect": "4:5",
       "toolUrl": "https://chatgpt.com",
-      "tags": "halo, sun, flowers, dreamy, editorial, fashion, cinematic, film grain, solo",
       "bestFor": "Dreamy fashion editorials",
       "type": "Editorial",
       "output": "Image",
+      "tags": "halo, sun, flowers, dreamy, editorial, fashion, cinematic, film grain, solo",
       "images": [],
       "steps": [
         "Copy the prompt.",
