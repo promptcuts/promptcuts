@@ -659,7 +659,11 @@
     .then(j => {
       // Newest date first; prompts without a date go last. Ties fall back to number.
       const when = p => (p.date ? Date.parse(p.date) : NaN) || 0;
-      DATA = (j.prompts || []).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
+      // Hide prompts whose "golive" date is still in the future (YYYY-MM-DD, local time)
+      const now = new Date();
+      const liveToday = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+      const isLive = p => !p.golive || String(p.golive) <= liveToday;
+      DATA = (j.prompts || []).filter(isLive).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
       runIntro(() => {
         route();
         const path = location.pathname.replace(/\/+$/, "") || "/";
