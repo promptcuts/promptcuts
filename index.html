@@ -377,9 +377,10 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const coverOrPh = (p, label) => {
     const src = p.images && p.images[0] && p.images[0].src;
-    return src
-      ? `<img class="cover" src="${esc(src)}" alt="${esc(p.title)}" loading="lazy">`
-      : `<div class="ph">${esc(label || "Image coming soon")}</div>`;
+    if (!src) return `<div class="ph">${esc(label || "Image coming soon")}</div>`;
+    // Small thumbnail for the grid; falls back to the full photo if the thumbnail is missing
+    const thumb = src.replace(/^\/prompts\//, "/prompts/thumbs/").replace(/\.(png|jpe?g)$/i, ".jpg");
+    return `<img class="cover" src="${esc(thumb)}" data-full="${esc(src)}" alt="${esc(p.title)}" loading="lazy" decoding="async" onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}">`;
   };
 
   let DATA = [];
