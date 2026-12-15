@@ -659,8 +659,8 @@
     .then(j => {
       // Newest date first; prompts without a date go last. Ties fall back to number.
       const when = p => (p.date ? Date.parse(p.date) : NaN) || 0;
-      // Only prompts with status "Draft" are hidden; "Live" or no status shows on the site
-      const isLive = p => p.status !== "Draft";
+      // Prompts with live switched off are hidden; prompts without the switch show as before
+      const isLive = p => p.live !== false;
       DATA = (j.prompts || []).filter(isLive).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
       runIntro(() => {
         route();
