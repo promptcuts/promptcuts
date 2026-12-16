@@ -25,8 +25,6 @@ collections:
               - { name: number, label: "Number (4 digits, e.g. 0023)", widget: string, pattern: ['^\d{4}$', 'Use exactly 4 digits'] }
               - { name: featured, label: "Show on homepage as featured", widget: boolean, default: false }
               - { name: date, label: "Date (gallery sorts newest first)", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, required: false }
-              - { name: live, label: "Live now (on = visible right away; off = hidden unless a go-live time is set)", widget: boolean, default: false }
-              - { name: goLive, label: "Go live at (IST date and time; the prompt appears on the site from this moment)", widget: datetime, date_format: "YYYY-MM-DD", time_format: "HH:mm", required: false }
               - { name: title, label: Title, widget: string }
               - { name: description, label: Description, widget: text }
               - { name: aspect, label: Ratio, widget: string, default: "4:5" }

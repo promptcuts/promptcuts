@@ -377,10 +377,9 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const coverOrPh = (p, label) => {
     const src = p.images && p.images[0] && p.images[0].src;
-    if (!src) return `<div class="ph">${esc(label || "Image coming soon")}</div>`;
-    // Small thumbnail for the grid; falls back to the full photo if the thumbnail is missing
-    const thumb = src.replace(/^\/prompts\//, "/prompts/thumbs/").replace(/\.(png|jpe?g)$/i, ".jpg");
-    return `<img class="cover" src="${esc(thumb)}" data-full="${esc(src)}" alt="${esc(p.title)}" loading="lazy" decoding="async" onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}">`;
+    return src
+      ? `<img class="cover" src="${esc(src)}" alt="${esc(p.title)}" loading="lazy">`
+      : `<div class="ph">${esc(label || "Image coming soon")}</div>`;
   };
 
   let DATA = [];
@@ -660,9 +659,7 @@
     .then(j => {
       // Newest date first; prompts without a date go last. Ties fall back to number.
       const when = p => (p.date ? Date.parse(p.date) : NaN) || 0;
-      // Visible if Live is on, if it has no Live setting (older prompts), or if its go-live time has passed
-      const isLive = p => p.live === true || p.live === undefined || !!(p.goLive && Date.parse(p.goLive) <= Date.now());
-      DATA = (j.prompts || []).filter(isLive).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
+      DATA = (j.prompts || []).slice().sort((a, b) => when(b) - when(a) || b.number.localeCompare(a.number));
       runIntro(() => {
         route();
         const path = location.pathname.replace(/\/+$/, "") || "/";
