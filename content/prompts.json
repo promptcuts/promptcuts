@@ -820,6 +820,44 @@
         "If the face looks off, regenerate rather than editing the prompt."
       ],
       "prompt": "Close-up frontal portrait framed from shoulders up. Subject facing camera with a serious, intense expression.  \n\nOutfit & accessories: black baseball cap, modern over-ear headphones, dark waterproof jacket.  \n\nEnvironment: rainy urban night scene with visible droplets on skin and clothing.  \n\nLighting: cinematic lighting with cool soft key light (~5000K) shaping facial features, and a vivid red backlight (~8400K) behind the head creating a dramatic rim effect around cap and headphones.  \n\nBackground: dark, slightly textured charcoal background fading into deep shadows, with rain streaks in motion.  \n\nDetails: ultra-detailed water reflections on fabric and skin, visible moisture texture, subtle film grain.  \n\nLens: 85mm full-frame, f/1.8, shallow depth of field, sharp focus on eyes and droplets, smooth bokeh background.  \n\nMood: bold, gritty, stylish urban energy, high contrast, editorial polish.  \n\nStyle: cinematic composition, modern, high-detail, ultra-realistic textures, professional fashion photography."
+    },
+    {
+      "number": "0021",
+      "featured": false,
+      "date": "2026-12-15",
+      "title": "Red Stripe Monochrome Portrait",
+      "description": "Turns your photo into a black-and-white studio portrait against a dark textured wall, with bold red and white stripes, a wristwatch and a relaxed hand-on-chin pose.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "bestFor": "Solo",
+      "type": "Monochrome",
+      "output": "Image",
+      "tags": "monochrome, black and white, red stripe, studio, editorial, watch, portrait, solo",
+      "images": [
+        {
+          "src": "/prompts/uploads/21/ChatGPT Image 14 Dec 2026, 13_21_20.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/21/ChatGPT Image 14 Dec 2026, 13_07_44.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/21/ChatGPT Image 14 Dec 2026, 13_07_58.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/21/ChatGPT Image 14 Dec 2026, 13_07_53.png",
+          "alt": ""
+        }
+      ],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Use my uploaded photo as the facial identity reference. Preserve my recognizable facial features, skin tone, hairstyle, beard, age, and natural expression. Do not beautify or change my ethnicity.\n\nCreate a bold vertical 4:5 editorial portrait. Show me from the waist up, centered, with realistic head-to-body proportions. Pose me with one forearm across my chest and my hand near my chin, a wristwatch visible; let my other arm rest naturally at my side. Give me a direct, intense gaze and a serious expression.\n\nDress me in a crisp white button-up shirt with the sleeves rolled to the forearms, tucked into black tailored trousers. No logos or jewelry except a wristwatch.\n\nUse a dramatic black-and-white photographic style with fine film grain and natural skin texture. Place me against a dark, textured concrete wall with a solid red vertical stripe and a solid white stripe behind me. Add subtle red and white paint splashes across the background. Use soft directional front lighting, high contrast, and gentle shadows. Keep the face and upper body in sharp focus, with a professional editorial finish.\n\nNo text, lettering, logos, or watermark anywhere in the image."
     }
   ]
 }
