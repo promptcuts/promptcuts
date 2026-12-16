@@ -921,50 +921,6 @@
       ],
       "prompt": "Use my uploaded photo as the facial identity reference. Preserve my recognizable facial features, skin tone, hairstyle, beard, age, and natural expression. Do not beautify or change my ethnicity.\n\nCreate a bold vertical 4:5 editorial portrait. Show me from the waist up, centered, with realistic head-to-body proportions. Pose me with one forearm across my chest and my hand near my chin, a wristwatch visible; let my other arm rest naturally at my side. Give me a direct, intense gaze and a serious expression.\n\nDress me in a crisp white button-up shirt with the sleeves rolled to the forearms, tucked into black tailored trousers. No logos or jewelry except a wristwatch.\n\nUse a dramatic black-and-white photographic style with fine film grain and natural skin texture. Place me against a dark, textured concrete wall with a solid red vertical stripe and a solid white stripe behind me. Add subtle red and white paint splashes across the background. Use soft directional front lighting, high contrast, and gentle shadows. Keep the face and upper body in sharp focus, with a professional editorial finish.\n\nNo text, lettering, logos, or watermark anywhere in the image.",
       "status": "Draft"
-    },
-    {
-      "number": "0022",
-      "featured": false,
-      "date": "2026-12-17",
-      "live": false,
-      "goLive": "2026-12-17 18:30",
-      "title": "Low-Key Black Shirt Portrait",
-      "description": "Turns your photo into a moody studio portrait against a warm dark backdrop, with soft directional light, a black shirt and a steady, direct gaze.",
-      "aspect": "4:5",
-      "toolUrl": "https://chatgpt.com",
-      "bestFor": "Solo",
-      "type": "Cinematic",
-      "output": "Image",
-      "tags": "cinematic, low key, studio, dark, black shirt, portrait, editorial, solo",
-      "images": [
-        {
-          "src": "/prompts/uploads/22/Cinematic Portrait of a Bearded Indian Man.png",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/22/Cinematic Bearded Man in Thought.png",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/22/Cinematic Portrait of a Modern Man.png",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/22/Silver-Haired Gentleman in Shades.png",
-          "alt": ""
-        },
-        {
-          "src": "/prompts/uploads/22/Cinematic Portrait of a Silver-Bearded Icon.png",
-          "alt": ""
-        }
-      ],
-      "steps": [
-        "Copy the prompt.",
-        "Upload a clear photo of yourself to your AI image generator.",
-        "Paste the prompt and generate.",
-        "If the face looks off, regenerate rather than editing the prompt."
-      ],
-      "prompt": "Create an ultra-photorealistic, high-end cinematic editorial portrait using the uploaded photograph as the sole identity reference.\n\n**IDENTITY PRESERVATION — ABSOLUTE PRIORITY:**\\\nPreserve the exact identity of the person in the uploaded photograph. Maintain their original facial structure, face shape, eyes, eyebrows, nose, lips, jawline, ears, skin tone and distinctive facial characteristics. The person must remain immediately recognisable as themselves. Do not beautify, idealise, reshape, modify facial proportions or generate a different face. Preserve natural imperfections and authentic skin texture.\n\n**CREATIVE DIRECTION:**\\\nCreate a powerful, intense, sophisticated fashion-editorial portrait. The subject should project quiet confidence, strength and mystery. The image should resemble a premium luxury fashion campaign photographed in a professional dark studio.\n\n**POSE AND EXPRESSION:**\\\nFrame the subject from the chest upwards. Position the body at a subtle three-quarter angle, with the face turned slightly towards the camera. Maintain a composed, serious expression with a focused gaze. The posture should feel natural, confident and effortlessly commanding. Avoid exaggerated expressions or artificial modelling poses.\n\n**WARDROBE:**\\\nStyle the subject in a perfectly tailored, minimalist black outfit with a premium matte texture. Keep the styling sophisticated and understated. No distracting patterns, oversized accessories or visible logos.\n\n**LIGHTING — THE MOST IMPORTANT ELEMENT:**\\\nUse dramatic, hard directional chiaroscuro lighting.\n\nPosition a strong, focused key light approximately 45 degrees to one side of the subject and slightly above eye level. Let the light carve across the forehead, cheekbone, nose, jawline and neck, creating sharply defined highlights and deep, naturally falling shadows.\n\nAllow one side of the face to fall into rich darkness while retaining subtle, realistic facial detail. Introduce a very restrained rim light along the opposite shoulder and hair to separate the subject from the background.\n\nThe shadows must have depth and shape. The highlights must be controlled and realistic. Avoid flat frontal lighting, excessive fill light,"
     }
   ]
 }
