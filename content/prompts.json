@@ -900,6 +900,40 @@
         "If the face looks off, regenerate rather than editing the prompt."
       ],
       "prompt": "Create an ultra-photorealistic, high-end cinematic editorial portrait using the uploaded photograph as the sole identity reference.\n\n**IDENTITY PRESERVATION — ABSOLUTE PRIORITY:**\\\nPreserve the exact identity of the person in the uploaded photograph. Maintain their original facial structure, face shape, eyes, eyebrows, nose, lips, jawline, ears, skin tone and distinctive facial characteristics. The person must remain immediately recognisable as themselves. Do not beautify, idealise, reshape, modify facial proportions or generate a different face. Preserve natural imperfections and authentic skin texture.\n\n**CREATIVE DIRECTION:**\\\nCreate a powerful, intense, sophisticated fashion-editorial portrait. The subject should project quiet confidence, strength and mystery. The image should resemble a premium luxury fashion campaign photographed in a professional dark studio.\n\n**POSE AND EXPRESSION:**\\\nFrame the subject from the chest upwards. Position the body at a subtle three-quarter angle, with the face turned slightly towards the camera. Maintain a composed, serious expression with a focused gaze. The posture should feel natural, confident and effortlessly commanding. Avoid exaggerated expressions or artificial modelling poses.\n\n**WARDROBE:**\\\nStyle the subject in a perfectly tailored, minimalist black outfit with a premium matte texture. Keep the styling sophisticated and understated. No distracting patterns, oversized accessories or visible logos.\n\n**LIGHTING — THE MOST IMPORTANT ELEMENT:**\\\nUse dramatic, hard directional chiaroscuro lighting.\n\nPosition a strong, focused key light approximately 45 degrees to one side of the subject and slightly above eye level. Let the light carve across the forehead, cheekbone, nose, jawline and neck, creating sharply defined highlights and deep, naturally falling shadows.\n\nAllow one side of the face to fall into rich darkness while retaining subtle, realistic facial detail. Introduce a very restrained rim light along the opposite shoulder and hair to separate the subject from the background.\n\nThe shadows must have depth and shape. The highlights must be controlled and realistic. Avoid flat frontal lighting, excessive fill light,"
+    },
+    {
+      "number": "0023",
+      "featured": false,
+      "date": "2026-12-19",
+      "title": "Shades and Black Suit Noir",
+      "description": "Turns your photo into a moody studio portrait with a tailored black suit, dark tinted sunglasses, soft directional light and a dark textured backdrop.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "bestFor": "Solo",
+      "type": "Cinematic",
+      "output": "Image",
+      "tags": "cinematic, low key, studio, dark, black suit, sunglasses, portrait, editorial, solo",
+      "images": [
+        {
+          "src": "/prompts/uploads/23/1000010498.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/23/1000010497.png",
+          "alt": ""
+        },
+        {
+          "src": "/prompts/uploads/23/1000010502.png",
+          "alt": ""
+        }
+      ],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "Using the uploaded photograph as the sole identity reference, create an ultra-photorealistic luxury fashion editorial portrait.\n\nIDENTITY PRESERVATION IS NON-NEGOTIABLE. Preserve the person's exact facial identity, facial proportions, bone structure, eyes, nose, lips, jawline, skin tone and distinctive characteristics. Do not beautify, redesign or reinterpret the face.\n\nSCENE:\nA sophisticated dark architectural environment featuring monumental charcoal concrete walls. The subject stands confidently in the foreground, slightly turned away from the camera, with the face looking directly into the lens.\n\nWARDROBE:\nA perfectly tailored black luxury suit, black shirt, understated styling and premium fabric textures. No visible logos or unnecessary accessories.\n\nPOSE:\nNatural upright posture, relaxed shoulders, one hand casually resting inside a trouser pocket. A composed, intense expression conveying quiet authority.\n\nLIGHTING:\nCreate dramatic cinematic chiaroscuro using a single powerful, hard directional light source positioned high and approximately 45 degrees to one side. The light should sculpt the face, reveal natural skin texture and create clearly defined shadows across the cheekbones, jaw and neck.\n\nA subtle warm rim light separates the hair and shoulders from the dark architectural background. Preserve deep blacks without crushing all shadow detail. No flat lighting or artificial HDR effects.\n\nCAMERA AND IMAGE QUALITY:\nPhotographed as a premium full-frame fashion campaign using an 85mm portrait lens. Natural optical depth of field, precise focus on the eyes, realistic skin pores, individual hair strands, accurate anatomy, detailed fabric texture and natural photographic grain.\n\nCOMPOSITION:\nVertical 4:5 editorial composition, waist-up framing, balanced negative space, subject positioned slightly off-centre.\n\nFINAL LOOK:\nAn authentic photograph from an international luxury menswear campaign. Extremely realistic, sophisticated, sharp, cinematic and visually commanding.\n\nAvoid CGI appearance, artificial skin smoothing, excessive sharpening, plastic textures, exaggerated muscles, fake bokeh and synthetic lighting."
     }
   ]
 }
