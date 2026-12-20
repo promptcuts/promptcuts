@@ -934,6 +934,27 @@
         "If the face looks off, regenerate rather than editing the prompt."
       ],
       "prompt": "Using the uploaded photograph as the sole identity reference, create an ultra-photorealistic luxury fashion editorial portrait.\n\nIDENTITY PRESERVATION IS NON-NEGOTIABLE. Preserve the person's exact facial identity, facial proportions, bone structure, eyes, nose, lips, jawline, skin tone and distinctive characteristics. Do not beautify, redesign or reinterpret the face.\n\nSCENE:\nA sophisticated dark architectural environment featuring monumental charcoal concrete walls. The subject stands confidently in the foreground, slightly turned away from the camera, with the face looking directly into the lens.\n\nWARDROBE:\nA perfectly tailored black luxury suit, black shirt, understated styling and premium fabric textures. No visible logos or unnecessary accessories.\n\nPOSE:\nNatural upright posture, relaxed shoulders, one hand casually resting inside a trouser pocket. A composed, intense expression conveying quiet authority.\n\nLIGHTING:\nCreate dramatic cinematic chiaroscuro using a single powerful, hard directional light source positioned high and approximately 45 degrees to one side. The light should sculpt the face, reveal natural skin texture and create clearly defined shadows across the cheekbones, jaw and neck.\n\nA subtle warm rim light separates the hair and shoulders from the dark architectural background. Preserve deep blacks without crushing all shadow detail. No flat lighting or artificial HDR effects.\n\nCAMERA AND IMAGE QUALITY:\nPhotographed as a premium full-frame fashion campaign using an 85mm portrait lens. Natural optical depth of field, precise focus on the eyes, realistic skin pores, individual hair strands, accurate anatomy, detailed fabric texture and natural photographic grain.\n\nCOMPOSITION:\nVertical 4:5 editorial composition, waist-up framing, balanced negative space, subject positioned slightly off-centre.\n\nFINAL LOOK:\nAn authentic photograph from an international luxury menswear campaign. Extremely realistic, sophisticated, sharp, cinematic and visually commanding.\n\nAvoid CGI appearance, artificial skin smoothing, excessive sharpening, plastic textures, exaggerated muscles, fake bokeh and synthetic lighting."
+    },
+    {
+      "number": "0024",
+      "featured": false,
+      "date": "2026-12-20",
+      "title": "Overcast Field Linen Portrait",
+      "description": "Turns your photo into a relaxed outdoor portrait: a crisp white shirt, a dark jacket over the shoulder and tall grass under a soft, overcast sky.",
+      "aspect": "4:5",
+      "toolUrl": "https://chatgpt.com",
+      "bestFor": "Solo",
+      "type": "Natural editorial",
+      "output": "Image",
+      "tags": "outdoor, field, overcast, linen shirt, natural light, editorial, portrait, minimal, solo",
+      "images": [],
+      "steps": [
+        "Copy the prompt.",
+        "Upload a clear photo of yourself to your AI image generator.",
+        "Paste the prompt and generate.",
+        "If the face looks off, regenerate rather than editing the prompt."
+      ],
+      "prompt": "vvv"
     }
   ]
 }
