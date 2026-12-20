@@ -947,7 +947,12 @@
       "type": "Natural editorial",
       "output": "Image",
       "tags": "outdoor, field, overcast, linen shirt, natural light, editorial, portrait, minimal, solo",
-      "images": [],
+      "images": [
+        {
+          "src": "/prompts/uploads/0024/1000010525.png",
+          "alt": ""
+        }
+      ],
       "steps": [
         "Copy the prompt.",
         "Upload a clear photo of yourself to your AI image generator.",
